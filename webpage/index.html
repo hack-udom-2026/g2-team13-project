@@ -3,11 +3,102 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>การบ้านของฉัน</title>
+  <title>BIO Track</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>การบ้านของฉัน</h1>
+  <header class="navbar">
+    <a class="logo" href="#">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M12 21C4.5 15.5 3.5 8.5 12 3c8.5 5.5 7.5 12.5 0 18Z" fill="#2d6a4f"/>
+        <path d="M12 20V6" stroke="#faf6ec" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BIO<span class="accent">Track</span>
+    </a>
+    <div class="nav-right">
+      <nav class="menu">
+        <a href="#">HOME</a>
+        <a href="#">ABOUT</a>
+        <a href="#">EXPLORE</a>
+        <a href="#">GLOBAL MAP</a>
+      </nav>
+      <button id="logout-btn" class="btn btn-small" type="button">ออกจากระบบ</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <svg class="hero-art" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#fdf9ee"/>
+          <stop offset="1" stop-color="#e3f2e8"/>
+        </linearGradient>
+        <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#2d6a4f"/>
+          <stop offset="1" stop-color="#1b4332"/>
+        </linearGradient>
+        <path id="tree" d="M0 -52 L20 -8 L7 -8 L26 24 L9 24 L9 38 L-9 38 L-9 24 L-26 24 L-7 -8 L-20 -8 Z"/>
+        <path id="leaf" d="M0 0 C-26 -34 -26 -74 0 -104 C26 -74 26 -34 0 0 Z"/>
+        <path id="bird" d="M0 0 Q10 -12 20 0 Q30 -12 40 0" fill="none" stroke-width="4" stroke-linecap="round"/>
+      </defs>
+
+      <rect width="1440" height="720" fill="url(#sky)"/>
+      <circle cx="1120" cy="168" r="108" fill="#b7e4c7" opacity="0.35"/>
+      <circle cx="1120" cy="168" r="62" fill="#b7e4c7"/>
+
+      <use href="#bird" transform="translate(620 170)" stroke="#2d6a4f"/>
+      <use href="#bird" transform="translate(720 140) scale(0.75)" stroke="#2d6a4f"/>
+      <use href="#bird" transform="translate(790 195) scale(0.6)" stroke="#2d6a4f"/>
+      <use href="#bird" transform="translate(1170 255) scale(0.9)" stroke="#2d6a4f"/>
+
+      <path d="M0 470 Q220 360 440 460 Q660 545 880 445 Q1100 360 1320 465 Q1380 490 1440 470 L1440 720 L0 720 Z" fill="#cde7d5"/>
+      <use href="#tree" transform="translate(300 445) scale(0.85)" fill="#79bd9d"/>
+      <use href="#tree" transform="translate(352 452) scale(0.65)" fill="#79bd9d"/>
+      <use href="#tree" transform="translate(1195 448) scale(0.85)" fill="#79bd9d"/>
+      <use href="#tree" transform="translate(1247 455) scale(0.6)" fill="#79bd9d"/>
+
+      <path d="M0 545 Q200 445 430 535 Q650 615 880 520 Q1110 435 1330 545 Q1390 570 1440 550 L1440 720 L0 720 Z" fill="#8fd0a9"/>
+      <use href="#tree" transform="translate(120 545) scale(1.25)" fill="#2d6a4f"/>
+      <use href="#tree" transform="translate(188 552) scale(1.6)" fill="#1b4332"/>
+      <use href="#tree" transform="translate(252 545) scale(1.0)" fill="#2d6a4f"/>
+      <use href="#tree" transform="translate(975 545) scale(1.1)" fill="#2d6a4f"/>
+      <use href="#tree" transform="translate(1042 555) scale(1.55)" fill="#1b4332"/>
+      <use href="#tree" transform="translate(1102 548) scale(0.95)" fill="#2d6a4f"/>
+
+      <path d="M0 625 Q240 525 480 605 Q720 680 960 595 Q1200 515 1440 615 L1440 720 L0 720 Z" fill="url(#ground)"/>
+
+      <g transform="translate(860 660)" fill="#f3efe2">
+        <ellipse cx="0" cy="0" rx="24" ry="15"/>
+        <circle cx="19" cy="-13" r="9.5"/>
+        <ellipse cx="14" cy="-30" rx="4.5" ry="13" transform="rotate(-14 14 -30)"/>
+        <ellipse cx="23" cy="-29" rx="4.5" ry="13" transform="rotate(10 23 -29)"/>
+        <circle cx="-23" cy="-9" r="5.5"/>
+      </g>
+
+      <g stroke="#b7e4c7" stroke-width="3" stroke-linecap="round">
+        <path d="M1000 668 v-16"/>
+        <path d="M1062 660 v-14"/>
+        <path d="M1240 668 v-16"/>
+      </g>
+      <circle cx="1000" cy="648" r="6" fill="#b7e4c7"/>
+      <circle cx="1062" cy="642" r="5" fill="#d8f0e0"/>
+      <circle cx="1240" cy="648" r="6" fill="#b7e4c7"/>
+
+      <g transform="translate(1385 724)">
+        <use href="#leaf" transform="rotate(-28) scale(1.5)" fill="#2d6a4f"/>
+        <use href="#leaf" transform="rotate(-6) scale(1.8)" fill="#1b4332"/>
+        <use href="#leaf" transform="rotate(16) scale(1.5)" fill="#52b788"/>
+      </g>
+    </svg>
+    <div class="hero-shade"></div>
+
+    <div class="hero-content">
+      <span class="hero-tag">ความหลากหลายทางชีวภาพ</span>
+      <h1>Discover. Track. <span class="accent">Protect.</span></h1>
+      <p class="hero-desc">BIOTrack คือแพลตฟอร์มสำหรับติดตามความหลากหลายทางชีวภาพทั่วโลก รวบรวมข้อมูลพืช สัตว์ และระบบนิเวศ เพื่อให้ทุกคนได้ค้นพบ เข้าใจ และร่วมกันปกป้องธรรมชาติ</p>
+      <a class="btn" href="#">Biodiversity</a>
+    </div>
+  </section>
 
   <script src="script.js"></script>
 </body>

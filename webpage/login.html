@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>เข้าสู่ระบบ | BIO Track</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-body">
+  <main class="auth-card">
+    <a class="logo auth-logo" href="index.html">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+        <path d="M12 21C4.5 15.5 3.5 8.5 12 3c8.5 5.5 7.5 12.5 0 18Z" fill="#2d6a4f"/>
+        <path d="M12 20V6" stroke="#faf6ec" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BIO<span class="accent">Track</span>
+    </a>
+    <h1 class="auth-title">เข้าสู่ระบบ</h1>
+    <p class="auth-sub">ยินดีต้อนรับกลับมาอีกครั้ง</p>
+
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label for="login-identifier">Username หรือ Email</label>
+        <input id="login-identifier" type="text" autocomplete="username" placeholder="เช่น naturelover หรือ name@mail.com">
+      </div>
+      <div class="field">
+        <label for="login-password">รหัสผ่าน</label>
+        <div class="password-wrap">
+          <input id="login-password" type="password" autocomplete="current-password" placeholder="••••••••">
+          <button type="button" class="toggle-password" aria-label="แสดงหรือซ่อนรหัสผ่าน">
+            <svg class="eye" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/>
+              <circle cx="12" cy="12" r="2.7" fill="currentColor"/>
+            </svg>
+            <svg class="eye-off" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z" fill="none" stroke="currentColor" stroke-width="2"/>
+              <path d="M4 4 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <p id="login-error" class="form-error" hidden></p>
+      <button type="submit" class="btn btn-full">Login</button>
+    </form>
+
+    <div class="auth-links">
+      <a href="#">ลืมรหัสผ่าน?</a>
+      <a href="register.html">สมัครสมาชิกใหม่</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
