@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ทานตะวัน">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <circle cx="330" cy="52" r="36" fill="#f3e3a6" opacity="0.6"/>
+  <ellipse cx="200" cy="244" rx="140" ry="18" fill="#cde7d5"/>
+  <path d="M200 120V236" stroke="#2d6a4f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200 188 C160 184 138 160 126 138 C162 138 186 156 200 180Z" fill="#52b788"/>
+  <path d="M200 206 C238 202 262 180 274 158 C238 158 214 176 200 198Z" fill="#40916c"/>
+  <g transform="translate(200 108)">
+    <g fill="#f4c430">
+      <ellipse cx="0" cy="-62" rx="14" ry="34"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(300)"/>
+      <ellipse cx="0" cy="-62" rx="14" ry="34" transform="rotate(330)"/>
+    </g>
+    <circle cx="0" cy="0" r="34" fill="#8b5e34"/>
+    <circle cx="0" cy="0" r="24" fill="#6f4a28"/>
+    <circle cx="-8" cy="-6" r="3" fill="#a47148"/>
+    <circle cx="9" cy="-4" r="3" fill="#a47148"/>
+    <circle cx="2" cy="10" r="3" fill="#a47148"/>
+  </g>
+</svg>

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Global Map | BIO Track</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M12 21C4.5 15.5 3.5 8.5 12 3c8.5 5.5 7.5 12.5 0 18Z" fill="#2d6a4f"/>
+        <path d="M12 20V6" stroke="#faf6ec" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BIO<span class="accent">Track</span>
+    </a>
+    <div class="nav-right">
+      <nav class="menu">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="explore.html">EXPLORE</a>
+        <a href="map.html" class="active">GLOBAL MAP</a>
+        <a href="stats.html">STATS</a>
+        <a href="knowledge.html">KNOWLEDGE</a>
+      </nav>
+      <a class="btn btn-small" href="login.html">เข้าสู่ระบบ</a>
+    </div>
+  </header>
+
+  <main class="explore-page map-page">
+    <section class="explore-head">
+      <span class="hero-tag">แผนที่โลก</span>
+      <h1>Global <span class="accent">Map</span></h1>
+      <p>แสดงตำแหน่งที่พบพืชและสัตว์ทั่วโลก คลิกหมุดเพื่อดูข้อมูลการพบเห็น</p>
+    </section>
+
+    <div class="map-layout">
+      <section class="map-card">
+        <div class="map-toolbar">
+          <div class="map-legend">
+            <span><i class="legend-dot plant"></i>Plants</span>
+            <span><i class="legend-dot animal"></i>Animals</span>
+          </div>
+          <span id="sighting-count" class="map-count"></span>
+        </div>
+        <div id="map-canvas" class="map-canvas">
+          <svg class="world-map" viewBox="0 0 360 180" preserveAspectRatio="none" aria-hidden="true">
+            <rect width="360" height="180" fill="#e8f4ec"/>
+            <g stroke="#cde7d5" stroke-width="1">
+              <path d="M60 0V180M120 0V180M180 0V180M240 0V180M300 0V180"/>
+              <path d="M0 45H360M0 90H360M0 135H360"/>
+            </g>
+            <g fill="#b7e4c7" stroke="#95d5b2" stroke-width="1.2" stroke-linejoin="round">
+              <path d="M20 25 L55 15 L100 20 L115 40 L100 60 L85 78 L70 70 L55 55 L30 48 L15 38 Z"/>
+              <path d="M125 8 L155 6 L160 28 L140 38 L125 26 Z"/>
+              <path d="M82 80 L110 78 L120 95 L112 125 L98 155 L88 140 L80 110 Z"/>
+              <path d="M170 28 L205 22 L215 40 L198 55 L175 52 L165 40 Z"/>
+              <path d="M172 62 L205 58 L220 78 L212 110 L198 132 L185 120 L175 95 L165 78 Z"/>
+              <path d="M215 25 L270 18 L315 30 L330 50 L310 68 L285 75 L262 68 L245 80 L230 72 L218 55 Z"/>
+              <path d="M262 72 L275 70 L272 92 L262 86 Z"/>
+              <path d="M285 88 L302 86 L306 100 L290 104 Z"/>
+              <path d="M285 115 L322 112 L330 135 L312 150 L290 140 Z"/>
+              <ellipse cx="306" cy="106" rx="9" ry="3"/>
+              <ellipse cx="326" cy="118" rx="5" ry="2.5"/>
+              <ellipse cx="334" cy="146" rx="4" ry="6"/>
+              <ellipse cx="330" cy="62" rx="4" ry="8"/>
+            </g>
+          </svg>
+          <div id="map-markers" class="map-markers"></div>
+        </div>
+      </section>
+
+      <aside class="map-side">
+        <div id="sighting-detail" class="map-detail-card">
+          <h3>ตำแหน่งที่พบ</h3>
+          <p>เลือกหมุดบนแผนที่หรือรายการด้านล่างเพื่อดูข้อมูลการพบเห็น</p>
+        </div>
+        <div class="map-list-card">
+          <h3>การพบเห็นล่าสุด</h3>
+          <div id="sighting-list" class="sighting-list">
+            <p class="loading-text">กำลังโหลด...</p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <p class="api-note">ตำแหน่งบนแผนที่เป็นข้อมูลตัวอย่างในระบบ ยังไม่ได้เชื่อมต่อฐานข้อมูลหรือบริการแผนที่จริง</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

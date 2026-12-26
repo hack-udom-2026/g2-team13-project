@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="กุหลาบ">
+  <rect width="400" height="260" fill="#faf6ec"/>
+  <ellipse cx="200" cy="240" rx="140" ry="16" fill="#cde7d5"/>
+  <path d="M200 236 C196 190 202 150 198 112" fill="none" stroke="#2d6a4f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M198 180 C164 176 144 156 138 132 C164 136 186 152 198 172Z" fill="#52b788"/>
+  <path d="M200 198 C234 194 254 174 260 150 C234 154 212 170 200 190Z" fill="#40916c"/>
+  <g transform="translate(198 88)">
+    <circle cx="0" cy="0" r="48" fill="#e63946"/>
+    <circle cx="0" cy="0" r="36" fill="#f4a6b8"/>
+    <circle cx="0" cy="0" r="24" fill="#e63946"/>
+    <circle cx="0" cy="0" r="12" fill="#f4a6b8"/>
+    <path d="M-44 14 C-56 34 -38 54 -16 52 C-34 42 -38 28 -30 12Z" fill="#52b788"/>
+    <path d="M44 14 C56 34 38 54 16 52 C34 42 38 28 30 12Z" fill="#40916c"/>
+  </g>
+</svg>

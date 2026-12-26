@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="มอส">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="224" rx="170" ry="26" fill="#cde7d5"/>
+  <ellipse cx="150" cy="190" rx="70" ry="38" fill="#9aa5a1"/>
+  <ellipse cx="258" cy="198" rx="56" ry="30" fill="#87928e"/>
+  <path d="M94 168 C110 128 190 124 206 168 C222 204 176 220 140 212 C106 204 84 190 94 168Z" fill="#52b788"/>
+  <path d="M214 182 C226 148 292 144 306 180 C316 208 276 224 246 214 C222 206 206 198 214 182Z" fill="#40916c"/>
+  <path d="M140 138 C156 122 184 124 194 144 C174 154 154 152 140 138Z" fill="#95d5b2"/>
+  <g stroke="#2d6a4f" stroke-width="3" stroke-linecap="round">
+    <path d="M132 150 V112"/>
+    <path d="M168 144 V104"/>
+    <path d="M262 162 V126"/>
+  </g>
+  <g fill="#f4c430">
+    <ellipse cx="132" cy="108" rx="7" ry="10"/>
+    <ellipse cx="168" cy="100" rx="7" ry="10"/>
+    <ellipse cx="262" cy="122" rx="7" ry="10"/>
+  </g>
+  <g fill="#2d6a4f">
+    <circle cx="112" cy="180" r="4"/>
+    <circle cx="146" cy="192" r="5"/>
+    <circle cx="174" cy="176" r="4"/>
+    <circle cx="248" cy="184" r="4"/>
+    <circle cx="282" cy="192" r="5"/>
+  </g>
+</svg>

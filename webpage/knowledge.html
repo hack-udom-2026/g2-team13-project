@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nature Knowledge | BIO Track</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M12 21C4.5 15.5 3.5 8.5 12 3c8.5 5.5 7.5 12.5 0 18Z" fill="#2d6a4f"/>
+        <path d="M12 20V6" stroke="#faf6ec" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BIO<span class="accent">Track</span>
+    </a>
+    <div class="nav-right">
+      <nav class="menu">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="explore.html">EXPLORE</a>
+        <a href="map.html">GLOBAL MAP</a>
+        <a href="stats.html">STATS</a>
+        <a href="knowledge.html" class="active">KNOWLEDGE</a>
+      </nav>
+      <a class="btn btn-small" href="login.html">เข้าสู่ระบบ</a>
+    </div>
+  </header>
+
+  <main class="explore-page knowledge-page">
+    <section class="explore-head">
+      <span class="hero-tag">คลังความรู้</span>
+      <h1>Nature <span class="accent">Knowledge</span></h1>
+      <p>เรียนรู้เกี่ยวกับธรรมชาติ ระบบนิเวศ และการอนุรักษ์ความหลากหลายทางชีวภาพ</p>
+      <div id="knowledge-filters" class="jump-links" role="group" aria-label="กรองหมวดหมู่">
+        <button type="button" class="active" data-category="all">ทั้งหมด</button>
+        <button type="button" data-category="forest">ป่าไม้</button>
+        <button type="button" data-category="ocean">มหาสมุทร</button>
+        <button type="button" data-category="conservation">การอนุรักษ์</button>
+        <button type="button" data-category="climate">ภูมิอากาศ</button>
+      </div>
+    </section>
+
+    <div class="knowledge-grid">
+      <article class="knowledge-card" data-category="forest">
+        <span class="knowledge-tag">ป่าไม้</span>
+        <h2>ความสำคัญของป่าต้นน้ำ</h2>
+        <p>ป่าต้นน้ำช่วยดูดซับน้ำฝนไว้ในดิน ปล่อยน้ำลงสู่ลำธารอย่างช้า ๆ และป้องกันการพังทลายของหน้าดิน ทำให้ชุมชนมีน้ำใช้ตลอดปี</p>
+        <details>
+          <summary>อ่านเพิ่มเติม</summary>
+          <p>เมื่อป่าถูกตัดทำลาย น้ำฝนจะไหลบ่าลงสู่พื้นที่ด้านล่างอย่างรวดเร็ว ก่อให้เกิดน้ำท่วมและดินถล่มในฤดูฝน และขาดแคลนน้ำในฤดูแล้ง การรักษาป่าต้นน้ำจึงเป็นการลงทุนระยะยาวเพื่อความอยู่รอดของทุกชีวิต</p>
+        </details>
+      </article>
+
+      <article class="knowledge-card" data-category="ocean">
+        <span class="knowledge-tag">มหาสมุทร</span>
+        <h2>แนวปะการังกับระบบนิเวศทางทะเล</h2>
+        <p>แนวปะการังเปรียบเสมือนป่าฝนใต้ทะเล เป็นที่อยู่อาศัยและแหล่งอาหารของสัตว์ทะเลหลายพันชนิด รวมถึงปลาที่มนุษย์บริโภค</p>
+        <details>
+          <summary>อ่านเพิ่มเติม</summary>
+          <p>ปะการังเป็นสัตว์ขนาดเล็กที่อาศัยอยู่ร่วมกับสาหร่ายขนาดจิ๋ว เมื่อน้ำทะเลร้อนขึ้นหรือมีการทิ้งขยะพลาสติก ปะการังจะเกิดภาวะฟอกขาวและตายได้ การลดขยะและไม่รบกวนแนวปะการังช่วยให้ระบบนิเวศฟื้นตัวได้</p>
+        </details>
+      </article>
+
+      <article class="knowledge-card" data-category="conservation">
+        <span class="knowledge-tag">การอนุรักษ์</span>
+        <h2>ทำไมความหลากหลายทางชีวภาพจึงสำคัญ</h2>
+        <p>สิ่งมีชีวิตแต่ละชนิดมีบทบาทในระบบนิเวศ ไม่ว่าจะเป็นผู้ผลิต ผู้บริโภค หรือผู้ย่อยสลาย การสูญเสียชนิดใดชนิดหนึ่งย่อมส่งผลต่อห่วงโซ่อาหารทั้งหมด</p>
+        <details>
+          <summary>อ่านเพิ่มเติม</summary>
+          <p>ความหลากหลายทางชีวภาพทำให้ระบบนิเวศมีความยืดหยุ่นต่อภัยธรรมชาติและโรคระบาด อีกทั้งยังเป็นแหล่งอาหาร ยารักษาโรค และวัสดุที่มนุษย์พึ่งพา การปกป้องถิ่นที่อยู่และลดการใช้สารเคมีจึงเป็นเรื่องจำเป็น</p>
+        </details>
+      </article>
+
+      <article class="knowledge-card" data-category="climate">
+        <span class="knowledge-tag">ภูมิอากาศ</span>
+        <h2>การเปลี่ยนแปลงสภาพภูมิอากาศกับสิ่งมีชีวิต</h2>
+        <p>อุณหภูมิที่สูงขึ้นและฤดูกาลที่แปรปรวนทำให้พืชออกดอกผิดเวลา สัตว์อพยพเปลี่ยนเส้นทาง และชนิดพันธุ์ที่ปรับตัวไม่ทันอาจลดจำนวนลง</p>
+        <details>
+          <summary>อ่านเพิ่มเติม</summary>
+          <p>การลดการปล่อยก๊าซเรือนกระจก การปลูกป่า และการลดขยะอาหาร ช่วยชะลอการเปลี่ยนแปลงภูมิอากาศได้ ทุกคนสามารถเริ่มจากพฤติกรรมเล็ก ๆ ในชีวิตประจำวัน</p>
+        </details>
+      </article>
+
+      <article class="knowledge-card" data-category="forest">
+        <span class="knowledge-tag">ป่าไม้</span>
+        <h2>นกเงือกกับสุขภาพป่า</h2>
+        <p>นกเงือกกินผลไม้หลากหลายชนิดและบินไปไกล ทำให้เมล็ดพันธุ์กระจายไปตามพื้นที่ต่าง ๆ ช่วยให้ป่าฟื้นตัวตามธรรมชาติ</p>
+        <details>
+          <summary>อ่านเพิ่มเติม</summary>
+          <p>การพบนกเงือกในพื้นที่ใดบ่งชี้ว่าป่านั้นยังมีความสมบูรณ์และมีต้นไม้ขนาดใหญ่พอสำหรับการทำรัง การอนุรักษ์ป่าดิบชื้นจึงเท่ากับปกป้องบ้านของนกเงือกและสิ่งมีชีวิตอื่น ๆ ไปพร้อมกัน</p>
+        </details>
+      </article>
+
+      <article class="knowledge-card" data-category="conservation">
+        <span class="knowledge-tag">การอนุรักษ์</span>
+        <h2>วิธีง่าย ๆ ที่ทุกคนช่วยอนุรักษ์ธรรมชาติได้</h2>
+        <p>การแยกขยะ ลดการใช้พลาสติกครั้งเดียว ปลูกต้นไม้พื้นถิ่น และบันทึกการพบเห็นสิ่งมีชีวิต ล้วนเป็นส่วนหนึ่งของการอนุรักษ์</p>
+        <details>
+          <summary>อ่านเพิ่มเติม</summary>
+          <p>ทุกครั้งที่เราบันทึกข้อมูลพืชหรือสัตว์ในพื้นที่ของเรา ข้อมูลเหล่านั้นจะช่วยนักวิจัยติดตามการเปลี่ยนแปลงของระบบนิเวศได้ ยิ่งมีคนร่วมบันทึกมากเท่าไร ภาพรวมของธรรมชาติก็ยิ่งชัดเจนขึ้นเท่านั้น</p>
+        </details>
+      </article>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

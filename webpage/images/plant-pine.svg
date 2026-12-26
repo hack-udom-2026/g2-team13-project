@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ต้นสน">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="242" rx="150" ry="16" fill="#b7e4c7"/>
+  <rect x="188" y="196" width="24" height="44" rx="5" fill="#8b5e34"/>
+  <path d="M200 28 L276 106 H238 L300 174 H252 L314 228 H86 L148 174 H100 L162 106 H124 Z" fill="#2d6a4f"/>
+  <path d="M200 28 L276 106 H238 L300 174 H252 L314 228 H200Z" fill="#40916c" opacity="0.65"/>
+  <path d="M200 64 L246 118 H218 L258 162 H148 L182 118 H158 Z" fill="#52b788" opacity="0.55"/>
+  <g fill="none" stroke="#1b4332" stroke-width="4" stroke-linecap="round">
+    <path d="M200 198 V228"/>
+    <path d="M200 210 L184 224 M200 210 L216 224"/>
+  </g>
+  <circle cx="320" cy="54" r="28" fill="#f3e3a6" opacity="0.6"/>
+</svg>

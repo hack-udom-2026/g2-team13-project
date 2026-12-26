@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ม้าลาย">
+  <rect width="400" height="260" fill="#fdf4dc"/>
+  <ellipse cx="200" cy="236" rx="170" ry="18" fill="#d8e8c8"/>
+  <rect x="120" y="188" width="24" height="50" rx="10" fill="#faf6ec" stroke="#2b2b2b" stroke-width="2"/>
+  <rect x="156" y="190" width="24" height="48" rx="10" fill="#faf6ec" stroke="#2b2b2b" stroke-width="2"/>
+  <rect x="228" y="188" width="24" height="50" rx="10" fill="#faf6ec" stroke="#2b2b2b" stroke-width="2"/>
+  <rect x="262" y="190" width="24" height="48" rx="10" fill="#faf6ec" stroke="#2b2b2b" stroke-width="2"/>
+  <ellipse cx="200" cy="168" rx="92" ry="50" fill="#faf6ec"/>
+  <g fill="#2b2b2b">
+    <path d="M150 120 C142 146 142 188 152 214 C162 214 168 208 168 200 C158 178 158 146 166 120Z"/>
+    <path d="M190 116 C182 144 184 190 194 216 C206 216 212 208 210 198 C200 174 198 144 204 116Z"/>
+    <path d="M238 122 C230 148 232 188 242 212 C254 212 258 204 256 194 C246 172 246 148 250 124Z"/>
+    <path d="M274 142 C270 160 272 184 280 200 C288 194 290 184 288 174 C284 162 284 152 284 144Z"/>
+  </g>
+  <path d="M268 148 C300 130 326 108 348 84" fill="none" stroke="#faf6ec" stroke-width="34" stroke-linecap="round"/>
+  <path d="M292 138 L312 120 M316 112 L336 96" stroke="#2b2b2b" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="354" cy="76" rx="32" ry="22" fill="#faf6ec" transform="rotate(-30 354 76)"/>
+  <path d="M340 58 L332 34 L350 50Z" fill="#faf6ec" stroke="#2b2b2b" stroke-width="2"/>
+  <path d="M372 50 L374 26 L386 54Z" fill="#faf6ec" stroke="#2b2b2b" stroke-width="2"/>
+  <path d="M330 48 C346 36 364 34 380 40" fill="none" stroke="#2b2b2b" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="356" cy="70" r="5" fill="#1b2b1f"/>
+  <ellipse cx="380" cy="86" rx="14" ry="10" fill="#c9b9a6"/>
+  <path d="M112 150 C96 166 92 188 96 208" fill="none" stroke="#2b2b2b" stroke-width="6" stroke-linecap="round"/>
+  <path d="M96 206 C88 214 88 222 96 226 C104 220 104 212 100 206Z" fill="#2b2b2b"/>
+</svg>

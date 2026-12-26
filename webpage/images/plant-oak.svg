@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ต้นโอ๊ก">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="240" rx="160" ry="18" fill="#cde7d5"/>
+  <path d="M196 238 V140" stroke="#8b5e34" stroke-width="22" stroke-linecap="round"/>
+  <path d="M200 160 L166 128 M200 148 L238 116" stroke="#8b5e34" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="146" cy="102" r="48" fill="#40916c"/>
+  <circle cx="256" cy="98" r="50" fill="#2d6a4f"/>
+  <circle cx="200" cy="70" r="54" fill="#52b788"/>
+  <circle cx="176" cy="124" r="40" fill="#40916c"/>
+  <circle cx="232" cy="126" r="40" fill="#2d6a4f"/>
+  <g fill="#b08968" stroke="#8b5e34" stroke-width="2">
+    <ellipse cx="132" cy="170" rx="11" ry="14"/>
+    <ellipse cx="268" cy="176" rx="11" ry="14"/>
+    <path d="M122 160 q10 -8 20 0 v-6 q-10 -6 -20 0Z"/>
+    <path d="M258 166 q10 -8 20 0 v-6 q-10 -6 -20 0Z"/>
+  </g>
+</svg>

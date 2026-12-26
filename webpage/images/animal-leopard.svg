@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="เสือดาว">
+  <rect width="400" height="260" fill="#fdf4dc"/>
+  <ellipse cx="200" cy="234" rx="160" ry="18" fill="#cde7d5"/>
+  <path d="M98 156 C60 160 48 184 42 212 C64 206 84 192 96 172Z" fill="#f4c430"/>
+  <g fill="#2b2b2b">
+    <circle cx="64" cy="182" r="5"/><circle cx="80" cy="172" r="4"/><circle cx="52" cy="200" r="4"/>
+  </g>
+  <rect x="128" y="190" width="28" height="48" rx="12" fill="#f4c430"/>
+  <rect x="226" y="190" width="28" height="48" rx="12" fill="#f4c430"/>
+  <ellipse cx="186" cy="170" rx="88" ry="52" fill="#f4c430"/>
+  <path d="M248 160 C286 174 316 178 344 166 C332 190 300 196 256 184Z" fill="#f4c430"/>
+  <circle cx="300" cy="140" r="48" fill="#f4c430"/>
+  <path d="M264 110 L276 86 L290 110Z" fill="#f4c430"/>
+  <path d="M336 110 L324 86 L310 110Z" fill="#f4c430"/>
+  <path d="M276 92 L280 104 L270 102Z" fill="#2b2b2b"/>
+  <path d="M324 92 L320 104 L330 102Z" fill="#2b2b2b"/>
+  <g fill="none" stroke="#2b2b2b" stroke-width="4">
+    <circle cx="140" cy="134" r="7"/>
+    <circle cx="176" cy="128" r="7"/>
+    <circle cx="214" cy="138" r="7"/>
+    <circle cx="246" cy="154" r="6"/>
+    <circle cx="148" cy="176" r="7"/>
+    <circle cx="188" cy="184" r="7"/>
+    <circle cx="226" cy="176" r="6"/>
+    <circle cx="166" cy="156" r="6"/>
+    <circle cx="206" cy="158" r="6"/>
+    <circle cx="118" cy="162" r="5"/>
+  </g>
+  <circle cx="284" cy="134" r="6" fill="#2b2b2b"/>
+  <circle cx="316" cy="134" r="6" fill="#2b2b2b"/>
+  <circle cx="285" cy="133" r="2" fill="#faf6ec"/>
+  <circle cx="315" cy="133" r="2" fill="#faf6ec"/>
+  <path d="M292 158 C296 166 304 166 308 158 C304 172 296 172 292 158Z" fill="#faf6ec"/>
+  <path d="M294 154 L300 160 L306 154Z" fill="#e76f51"/>
+</svg>

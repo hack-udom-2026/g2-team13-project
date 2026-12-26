@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="นกยูง">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="238" rx="160" ry="18" fill="#cde7d5"/>
+  <g transform="translate(200 108)">
+    <g fill="#2d6a4f">
+      <path d="M0 0 C-86 -16 -146 -68 -166 -146 C-98 -142 -44 -96 -10 -20Z"/>
+      <path d="M0 0 C86 -16 146 -68 166 -146 C98 -142 44 -96 10 -20Z"/>
+      <path d="M0 0 C-52 -82 -66 -154 -38 -198 C-10 -152 12 -88 14 -10Z"/>
+      <path d="M0 0 C52 -82 66 -154 38 -198 C10 -152 -12 -88 -14 -10Z"/>
+      <path d="M0 0 C-14 -96 -4 -166 18 -196 C30 -142 30 -88 22 -12Z"/>
+    </g>
+    <g fill="#52b788">
+      <circle cx="-138" cy="-124" r="16"/>
+      <circle cx="-104" cy="-152" r="14"/>
+      <circle cx="138" cy="-124" r="16"/>
+      <circle cx="104" cy="-152" r="14"/>
+      <circle cx="-36" cy="-170" r="16"/>
+      <circle cx="36" cy="-170" r="16"/>
+    </g>
+    <g fill="#f4c430">
+      <circle cx="-138" cy="-124" r="7"/>
+      <circle cx="-104" cy="-152" r="6"/>
+      <circle cx="138" cy="-124" r="7"/>
+      <circle cx="104" cy="-152" r="6"/>
+      <circle cx="-36" cy="-170" r="7"/>
+      <circle cx="36" cy="-170" r="7"/>
+    </g>
+    <g fill="#1b4332">
+      <circle cx="-138" cy="-124" r="3"/>
+      <circle cx="138" cy="-124" r="3"/>
+      <circle cx="-36" cy="-170" r="3"/>
+      <circle cx="36" cy="-170" r="3"/>
+    </g>
+  </g>
+  <path d="M200 120 C188 156 186 182 190 198" fill="none" stroke="#1b4332" stroke-width="26" stroke-linecap="round"/>
+  <ellipse cx="196" cy="164" rx="42" ry="40" fill="#1d6fa3"/>
+  <path d="M200 196 C190 216 188 230 192 240" fill="none" stroke="#2d6a4f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M196 238 l-14 8 M206 238 l14 8" stroke="#d9a04b" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="196" cy="112" r="24" fill="#1d6fa3"/>
+  <path d="M208 102 C226 96 236 98 242 104 C232 112 218 114 206 112Z" fill="#f4c430"/>
+  <circle cx="202" cy="106" r="4" fill="#faf6ec"/>
+  <circle cx="203" cy="106" r="2" fill="#1b2b1f"/>
+  <path d="M182 86 L190 66 L198 84 M196 82 L206 64 L210 86" fill="none" stroke="#1d6fa3" stroke-width="3"/>
+  <g fill="#1d6fa3">
+    <circle cx="190" cy="64" r="3"/>
+    <circle cx="206" cy="62" r="3"/>
+  </g>
+</svg>

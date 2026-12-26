@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ปลาการ์ตูน">
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8f0e0"/>
+      <stop offset="1" stop-color="#8fd0c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#water)"/>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.8">
+    <circle cx="72" cy="60" r="8"/>
+    <circle cx="94" cy="40" r="5"/>
+    <circle cx="330" cy="74" r="7"/>
+    <circle cx="348" cy="52" r="4"/>
+  </g>
+  <path d="M40 232 C90 218 130 224 160 232 C130 242 86 242 40 232Z" fill="#2d6a4f" opacity="0.5"/>
+  <path d="M240 226 C280 212 330 214 366 226 C330 240 280 240 240 226Z" fill="#40916c" opacity="0.55"/>
+  <path d="M112 142 L58 100 L64 142 L58 184Z" fill="#f77f00"/>
+  <path d="M168 96 C186 70 220 68 240 86 L226 106Z" fill="#f77f00"/>
+  <path d="M170 190 C186 214 218 214 236 196 L224 178Z" fill="#f77f00"/>
+  <ellipse cx="212" cy="144" rx="104" ry="58" fill="#f77f00"/>
+  <g stroke="#1b4332" stroke-width="3" fill="#faf6ec">
+    <path d="M160 96 C154 126 154 164 160 192 C178 198 190 196 198 192 C190 162 190 126 198 94 C184 90 172 90 160 96Z"/>
+    <path d="M222 88 C216 120 216 170 222 199 C236 202 248 200 256 195 C250 164 250 122 256 91 C244 87 232 86 222 88Z"/>
+    <path d="M292 110 C290 132 290 156 292 178 C302 174 310 168 316 160 C322 142 320 124 312 110 C306 108 298 108 292 110Z"/>
+  </g>
+  <path d="M270 126 C284 134 284 154 270 162 C266 150 266 138 270 126Z" fill="#faf6ec" opacity="0.9"/>
+  <circle cx="288" cy="132" r="7" fill="#faf6ec"/>
+  <circle cx="289" cy="132" r="3.5" fill="#1b4332"/>
+  <path d="M304 144 C312 146 314 152 306 154" fill="none" stroke="#1b4332" stroke-width="3" stroke-linecap="round"/>
+</svg>

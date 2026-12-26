@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="แรด">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="236" rx="170" ry="18" fill="#b7e4c7"/>
+  <rect x="138" y="190" width="42" height="50" rx="14" fill="#7c8794"/>
+  <rect x="214" y="190" width="42" height="50" rx="14" fill="#7c8794"/>
+  <ellipse cx="196" cy="164" rx="102" ry="58" fill="#8d99ae"/>
+  <path d="M290 148 C316 144 342 160 354 182 C332 198 300 198 276 188Z" fill="#8d99ae"/>
+  <circle cx="318" cy="136" r="34" fill="#8d99ae"/>
+  <path d="M292 128 C286 112 282 98 276 88 C288 94 296 106 300 118Z" fill="#f4c430"/>
+  <path d="M304 124 C302 110 300 100 296 92 C308 98 314 110 316 122Z" fill="#f4c430"/>
+  <path d="M330 106 L340 74 L348 108Z" fill="#8d99ae"/>
+  <circle cx="330" cy="128" r="5" fill="#1b2b1f"/>
+  <path d="M348 176 C358 172 366 174 370 180 C362 186 352 186 346 182Z" fill="#8d99ae"/>
+  <g fill="none" stroke="#75808f" stroke-width="3">
+    <path d="M150 160 C168 170 184 172 200 168"/>
+    <path d="M170 190 C188 196 210 196 228 190"/>
+  </g>
+  <path d="M100 150 C108 170 108 192 96 206" fill="none" stroke="#8d99ae" stroke-width="10" stroke-linecap="round"/>
+</svg>

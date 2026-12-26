@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ต้นไทร">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="240" rx="180" ry="18" fill="#b7e4c7"/>
+  <rect x="184" y="120" width="32" height="120" rx="8" fill="#8b5e34"/>
+  <path d="M200 150 L140 112 M200 138 L260 100" stroke="#8b5e34" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="130" cy="92" r="56" fill="#2d6a4f"/>
+  <circle cx="270" cy="88" r="58" fill="#40916c"/>
+  <circle cx="200" cy="58" r="62" fill="#52b788"/>
+  <circle cx="164" cy="110" r="42" fill="#40916c"/>
+  <circle cx="238" cy="112" r="42" fill="#2d6a4f"/>
+  <g fill="none" stroke="#8b5e34" stroke-width="5" stroke-linecap="round">
+    <path d="M118 128 C114 166 118 200 112 236"/>
+    <path d="M148 130 C150 172 144 206 150 238"/>
+    <path d="M244 130 C240 170 246 206 240 238"/>
+    <path d="M278 128 C284 168 278 202 286 236"/>
+    <path d="M200 124 C196 164 202 200 198 236"/>
+  </g>
+  <g fill="none" stroke="#95d5b2" stroke-width="3" stroke-linecap="round">
+    <path d="M120 158 l6 4 M146 176 l6 4 M244 170 l-6 4 M280 162 l-6 4"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="มะขาม">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="240" rx="160" ry="18" fill="#cde7d5"/>
+  <path d="M180 238 C186 170 200 110 226 66" fill="none" stroke="#8b5e34" stroke-width="12" stroke-linecap="round"/>
+  <path d="M208 116 C240 122 268 112 292 94" fill="none" stroke="#8b5e34" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#52b788">
+    <ellipse cx="170" cy="96" rx="34" ry="11" transform="rotate(-26 170 96)"/>
+    <ellipse cx="246" cy="70" rx="34" ry="11" transform="rotate(22 246 70)"/>
+    <ellipse cx="286" cy="118" rx="34" ry="11" transform="rotate(-18 286 118)"/>
+    <ellipse cx="150" cy="140" rx="32" ry="10" transform="rotate(18 150 140)"/>
+  </g>
+  <g fill="#8b5e34" stroke="#6f4a28" stroke-width="2">
+    <path d="M232 154 C258 150 286 160 300 180 C276 188 250 178 232 166Z"/>
+    <path d="M212 176 C238 174 264 186 276 204 C252 210 228 200 212 188Z"/>
+    <path d="M252 126 C276 126 300 138 310 154 C288 158 266 148 252 138Z"/>
+  </g>
+  <g fill="none" stroke="#c9964b" stroke-width="2">
+    <path d="M246 158 C262 160 280 166 292 176"/>
+    <path d="M224 180 C242 184 258 190 270 200"/>
+  </g>
+</svg>

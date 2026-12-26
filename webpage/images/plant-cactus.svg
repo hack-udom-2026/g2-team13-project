@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="แคคตัส">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="224" rx="130" ry="20" fill="#cde7d5"/>
+  <path d="M148 184 H252 L238 232 H162 Z" fill="#d9a066"/>
+  <path d="M148 184 H252 L248 196 H152 Z" fill="#c98f55"/>
+  <rect x="176" y="96" width="48" height="96" rx="24" fill="#52b788"/>
+  <rect x="138" y="126" width="46" height="20" rx="10" fill="#40916c"/>
+  <rect x="138" y="104" width="22" height="42" rx="11" fill="#40916c"/>
+  <rect x="216" y="112" width="46" height="20" rx="10" fill="#40916c"/>
+  <rect x="240" y="88" width="22" height="44" rx="11" fill="#40916c"/>
+  <g stroke="#d8f0e0" stroke-width="2" stroke-linecap="round">
+    <path d="M186 114 v-6"/>
+    <path d="M214 122 v-6"/>
+    <path d="M192 144 v-6"/>
+    <path d="M210 162 v-6"/>
+    <path d="M188 176 v-6"/>
+    <path d="M212 94 v-6"/>
+    <path d="M156 116 v-6"/>
+    <path d="M252 104 v-6"/>
+  </g>
+  <circle cx="200" cy="90" r="12" fill="#f4a6b8"/>
+  <circle cx="200" cy="90" r="5" fill="#f4c430"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ปลาวาฬ">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cde7e8"/>
+      <stop offset="1" stop-color="#8fc7c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#sea)"/>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.7">
+    <path d="M200 76 C194 58 180 50 166 52 M200 76 C206 56 222 46 238 46 M200 78 V52"/>
+  </g>
+  <path d="M82 166 C60 140 38 134 22 144 C34 160 48 178 56 196 C70 188 82 178 82 166Z" fill="#3d7a8a"/>
+  <path d="M64 154 C42 152 22 160 12 174 C32 174 50 170 66 164Z" fill="#3d7a8a"/>
+  <path d="M320 150 C350 140 378 148 390 168 C370 192 334 198 306 188Z" fill="#3d7a8a"/>
+  <ellipse cx="208" cy="160" rx="128" ry="58" fill="#3d7a8a"/>
+  <path d="M180 102 C226 94 288 104 316 132 C280 112 226 110 180 118Z" fill="#2f6270"/>
+  <path d="M120 184 C168 208 236 210 286 190 C250 224 164 226 120 184Z" fill="#faf6ec" opacity="0.85"/>
+  <path d="M244 166 C252 164 258 168 258 176 C252 186 240 186 236 176 C236 170 240 166 244 166Z" fill="#faf6ec"/>
+  <circle cx="246" cy="172" r="4" fill="#1b2a2f"/>
+  <path d="M198 178 q18 8 36 0" fill="none" stroke="#2f6270" stroke-width="3" stroke-linecap="round"/>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.5">
+    <path d="M48 222 q14 -8 28 0"/>
+    <path d="M306 232 q14 -8 28 0"/>
+  </g>
+</svg>

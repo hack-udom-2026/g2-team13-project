@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ปลาฉลาม">
+  <defs>
+    <linearGradient id="ssea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cde7e8"/>
+      <stop offset="1" stop-color="#7fb9b8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#ssea)"/>
+  <path d="M0 218 Q100 202 200 216 T400 210 V260 H0Z" fill="#5c9d9c"/>
+  <g>
+    <path d="M52 150 L18 118 L24 156 L12 188Z" fill="#6c8a96"/>
+    <path d="M166 116 C194 80 220 82 226 88 C218 106 208 124 200 138Z" fill="#6c8a96"/>
+    <path d="M194 186 C214 196 234 190 244 180 C228 178 210 178 198 180Z" fill="#6c8a96"/>
+    <path d="M58 150 C94 116 196 112 288 136 C318 144 340 158 352 172 C310 190 228 196 152 184 C110 178 78 168 58 150Z" fill="#6c8a96"/>
+    <path d="M104 162 C162 174 246 172 326 160 C290 182 184 190 118 178Z" fill="#d8eef0"/>
+    <g fill="none" stroke="#3d5e6c" stroke-width="4">
+      <path d="M152 132 L162 146 M178 124 L188 138 M210 120 L220 134"/>
+    </g>
+    <circle cx="314" cy="148" r="6" fill="#1b2b1f"/>
+    <circle cx="315" cy="147" r="2" fill="#faf6ec"/>
+    <path d="M336 170 C348 170 358 172 364 176 C350 182 334 182 322 178Z" fill="#3d5e6c"/>
+    <g fill="#faf6ec">
+      <path d="M318 178 L324 190 L330 178Z"/>
+      <path d="M332 180 L338 190 L344 180Z"/>
+      <path d="M300 180 L306 190 L312 180Z"/>
+    </g>
+  </g>
+</svg>

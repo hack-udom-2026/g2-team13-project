@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ซากัวโร">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="238" rx="170" ry="18" fill="#f3e3c3"/>
+  <rect x="182" y="54" width="40" height="184" rx="20" fill="#40916c"/>
+  <path d="M182 138 H142 V112" fill="none" stroke="#40916c" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M222 158 H262 V124" fill="none" stroke="#40916c" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <g stroke="#2d6a4f" stroke-width="4" stroke-linecap="round">
+    <path d="M182 98 H222 M182 142 H222 M182 186 H222"/>
+  </g>
+  <g stroke="#95d5b2" stroke-width="2" stroke-linecap="round">
+    <path d="M174 78 h8 M174 118 h8 M174 162 h8 M174 204 h8"/>
+    <path d="M222 78 h8 M222 118 h8 M222 162 h8 M222 204 h8"/>
+    <path d="M122 122 v-8 M132 122 v-8 M250 132 v-8 M262 132 v-8"/>
+  </g>
+  <g fill="#f7a8c4">
+    <ellipse cx="202" cy="50" rx="10" ry="16"/>
+    <ellipse cx="188" cy="54" rx="8" ry="14" transform="rotate(-30 188 54)"/>
+    <ellipse cx="216" cy="54" rx="8" ry="14" transform="rotate(30 216 54)"/>
+  </g>
+  <circle cx="202" cy="52" r="5" fill="#f4c430"/>
+</svg>

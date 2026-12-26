@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ไผ่">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="242" rx="150" ry="16" fill="#cde7d5"/>
+  <g stroke="#2d6a4f" stroke-width="5">
+    <path d="M150 242 V40"/>
+    <path d="M200 242 V24"/>
+    <path d="M250 242 V52"/>
+  </g>
+  <g stroke="#40916c" stroke-width="14" stroke-linecap="round">
+    <path d="M150 220 V150"/>
+    <path d="M150 132 V70"/>
+    <path d="M200 220 V140"/>
+    <path d="M200 122 V50"/>
+    <path d="M250 220 V160"/>
+    <path d="M250 142 V82"/>
+  </g>
+  <g stroke="#b7e4c7" stroke-width="2">
+    <path d="M142 182 H158 M142 108 H158 M192 180 H208 M192 100 H208 M242 190 H258 M242 120 H258"/>
+  </g>
+  <g fill="#52b788">
+    <ellipse cx="126" cy="70" rx="34" ry="9" transform="rotate(-24 126 70)"/>
+    <ellipse cx="168" cy="54" rx="30" ry="8" transform="rotate(18 168 54)"/>
+    <ellipse cx="172" cy="94" rx="34" ry="9" transform="rotate(-20 172 94)"/>
+    <ellipse cx="224" cy="44" rx="34" ry="9" transform="rotate(22 224 44)"/>
+    <ellipse cx="228" cy="80" rx="30" ry="8" transform="rotate(-16 228 80)"/>
+    <ellipse cx="274" cy="74" rx="32" ry="9" transform="rotate(24 274 74)"/>
+    <ellipse cx="226" cy="120" rx="32" ry="8" transform="rotate(18 226 120)"/>
+  </g>
+</svg>

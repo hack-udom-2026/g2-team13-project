@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="เต่าบก">
+  <rect width="400" height="260" fill="#fdf4dc"/>
+  <ellipse cx="200" cy="236" rx="170" ry="18" fill="#d8e8c8"/>
+  <rect x="122" y="182" width="34" height="50" rx="14" fill="#8b5e34"/>
+  <rect x="170" y="190" width="34" height="44" rx="14" fill="#8b5e34"/>
+  <rect x="236" y="190" width="34" height="44" rx="14" fill="#8b5e34"/>
+  <rect x="284" y="182" width="34" height="50" rx="14" fill="#8b5e34"/>
+  <path d="M300 158 C330 152 350 164 358 182 C340 194 316 192 298 184Z" fill="#a47148"/>
+  <circle cx="338" cy="172" r="13" fill="#8b5e34"/>
+  <circle cx="342" cy="168" r="4" fill="#1b2b1f"/>
+  <path d="M288 130 C312 110 322 88 318 66 C296 78 282 100 278 128Z" fill="#a47148"/>
+  <path d="M100 178 C98 112 144 72 204 72 C264 72 310 112 308 178 C270 196 136 196 100 178Z" fill="#8b5e34"/>
+  <path d="M120 164 C122 112 156 86 204 86 C252 86 286 112 288 164 C252 178 154 178 120 164Z" fill="#a47148"/>
+  <g fill="none" stroke="#6f4a28" stroke-width="5">
+    <path d="M204 86 V170"/>
+    <path d="M150 100 L166 166"/>
+    <path d="M258 100 L242 166"/>
+    <path d="M120 134 C158 146 250 146 288 134"/>
+  </g>
+  <path d="M324 188 C336 190 344 186 350 180" fill="none" stroke="#6f4a28" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Statistics | BIO Track</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M12 21C4.5 15.5 3.5 8.5 12 3c8.5 5.5 7.5 12.5 0 18Z" fill="#2d6a4f"/>
+        <path d="M12 20V6" stroke="#faf6ec" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BIO<span class="accent">Track</span>
+    </a>
+    <div class="nav-right">
+      <nav class="menu">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="explore.html">EXPLORE</a>
+        <a href="map.html">GLOBAL MAP</a>
+        <a href="stats.html" class="active">STATS</a>
+        <a href="knowledge.html">KNOWLEDGE</a>
+      </nav>
+      <a class="btn btn-small" href="login.html">เข้าสู่ระบบ</a>
+    </div>
+  </header>
+
+  <main class="explore-page stats-page">
+    <section class="explore-head">
+      <span class="hero-tag">ข้อมูลสถิติ</span>
+      <h1>Biodiversity <span class="accent">Statistics</span></h1>
+      <p>ภาพรวมความหลากหลายทางชีวภาพจากข้อมูลการพบเห็นพืชและสัตว์</p>
+    </section>
+
+    <div id="stats-root">
+      <section id="stat-totals" class="stat-cards">
+        <p class="loading-text">กำลังโหลด...</p>
+      </section>
+
+      <div class="chart-grid">
+        <section class="chart-card chart-wide">
+          <h2>การพบเห็นรายเดือน</h2>
+          <div id="monthly-chart" class="bar-chart"></div>
+        </section>
+
+        <section class="chart-card">
+          <h2>สัดส่วน Plants และ Animals</h2>
+          <div id="category-chart" class="donut-wrap"></div>
+        </section>
+
+        <section class="chart-card">
+          <h2>ชนิดที่พบมากที่สุด</h2>
+          <div id="top-species" class="hbar-list"></div>
+        </section>
+
+        <section class="chart-card chart-wide">
+          <h2>การพบเห็นตามแหล่งที่อยู่อาศัย</h2>
+          <div id="habitat-list" class="hbar-list"></div>
+        </section>
+      </div>
+    </div>
+
+    <p class="api-note">กราฟนี้คำนวณจากข้อมูลตัวอย่างในระบบ ยังไม่ได้เชื่อมต่อฐานข้อมูลจริง</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ไอวี่">
+  <rect width="400" height="260" fill="#faf6ec"/>
+  <rect x="40" y="0" width="34" height="260" fill="#d9cbb3"/>
+  <path d="M58 4 C90 40 40 74 78 112 C112 146 64 180 96 216 C112 232 124 246 132 258" fill="none" stroke="#2d6a4f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M70 40 C118 28 158 48 184 88" fill="none" stroke="#40916c" stroke-width="6" stroke-linecap="round"/>
+  <path d="M76 116 C126 108 164 124 190 156" fill="none" stroke="#40916c" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#2d6a4f">
+    <path d="M100 48 L128 34 L118 58 L146 62 L122 80 L118 102 L98 84 L74 88 L86 66 L74 44Z"/>
+    <path d="M104 118 L132 104 L124 128 L152 134 L128 152 L122 174 L102 156 L78 160 L90 138 L78 116Z"/>
+    <path d="M114 186 L142 172 L134 196 L162 202 L138 220 L132 242 L112 224 L88 228 L100 206 L88 184Z"/>
+  </g>
+  <g fill="#52b788">
+    <path d="M180 84 L206 70 L198 94 L226 100 L202 118 L196 140 L176 122 L152 126 L164 104 L152 82Z" transform="scale(0.7) translate(96 40)"/>
+    <path d="M180 84 L206 70 L198 94 L226 100 L202 118 L196 140 L176 122 L152 126 L164 104 L152 82Z" transform="scale(0.6) translate(160 300)"/>
+  </g>
+  <g fill="#95d5b2">
+    <circle cx="88" cy="48" r="6"/>
+    <circle cx="104" cy="148" r="6"/>
+    <circle cx="92" cy="216" r="5"/>
+  </g>
+</svg>

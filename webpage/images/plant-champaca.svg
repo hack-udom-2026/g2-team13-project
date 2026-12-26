@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="จำปี">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="240" rx="150" ry="16" fill="#cde7d5"/>
+  <path d="M170 240 C184 176 214 120 292 78" fill="none" stroke="#8b5e34" stroke-width="10" stroke-linecap="round"/>
+  <path d="M214 160 C246 168 270 154 292 132" fill="none" stroke="#8b5e34" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#52b788">
+    <ellipse cx="210" cy="118" rx="34" ry="12" transform="rotate(-34 210 118)"/>
+    <ellipse cx="256" cy="160" rx="34" ry="12" transform="rotate(24 256 160)"/>
+    <ellipse cx="180" cy="188" rx="34" ry="12" transform="rotate(-22 180 188)"/>
+    <ellipse cx="286" cy="108" rx="28" ry="10" transform="rotate(18 286 108)"/>
+  </g>
+  <g>
+    <g transform="translate(170 112)">
+      <g fill="#f7e59b">
+        <ellipse cx="0" cy="-26" rx="12" ry="22"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="10" fill="#f4a261"/>
+    </g>
+    <g transform="translate(250 92) scale(0.9)">
+      <g fill="#fdf3c4">
+        <ellipse cx="0" cy="-26" rx="12" ry="22"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="10" fill="#f4a261"/>
+    </g>
+    <g transform="translate(304 158) scale(0.8)">
+      <g fill="#f7e59b">
+        <ellipse cx="0" cy="-26" rx="12" ry="22"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-26" rx="12" ry="22" transform="rotate(288)"/>
+      </g>
+      <circle cx="0" cy="0" r="10" fill="#f4a261"/>
+    </g>
+  </g>
+</svg>

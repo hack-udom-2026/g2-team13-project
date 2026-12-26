@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="เฟิร์น">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="240" rx="140" ry="16" fill="#cde7d5"/>
+  <path d="M200 236 C198 170 200 120 200 84" fill="none" stroke="#2d6a4f" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#52b788">
+    <ellipse cx="172" cy="112" rx="28" ry="10" transform="rotate(-34 172 112)"/>
+    <ellipse cx="228" cy="112" rx="28" ry="10" transform="rotate(34 228 112)"/>
+    <ellipse cx="164" cy="146" rx="32" ry="11" transform="rotate(-30 164 146)"/>
+    <ellipse cx="236" cy="146" rx="32" ry="11" transform="rotate(30 236 146)"/>
+    <ellipse cx="156" cy="182" rx="36" ry="12" transform="rotate(-26 156 182)"/>
+    <ellipse cx="244" cy="182" rx="36" ry="12" transform="rotate(26 244 182)"/>
+    <ellipse cx="150" cy="216" rx="38" ry="12" transform="rotate(-22 150 216)"/>
+    <ellipse cx="250" cy="216" rx="38" ry="12" transform="rotate(22 250 216)"/>
+    <ellipse cx="176" cy="78" rx="22" ry="9" transform="rotate(-40 176 78)"/>
+    <ellipse cx="224" cy="78" rx="22" ry="9" transform="rotate(40 224 78)"/>
+  </g>
+  <path d="M200 236 C150 220 118 190 110 154 M200 236 C250 220 282 190 290 154 M200 236 C130 226 96 202 86 172 M200 236 C270 226 304 202 314 172" fill="none" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#40916c">
+    <ellipse cx="128" cy="176" rx="20" ry="8" transform="rotate(-50 128 176)"/>
+    <ellipse cx="272" cy="176" rx="20" ry="8" transform="rotate(50 272 176)"/>
+    <ellipse cx="104" cy="204" rx="18" ry="7" transform="rotate(-56 104 204)"/>
+    <ellipse cx="296" cy="204" rx="18" ry="7" transform="rotate(56 296 204)"/>
+  </g>
+</svg>

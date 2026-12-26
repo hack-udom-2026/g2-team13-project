@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="โลมา">
+  <defs>
+    <linearGradient id="dsea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cde7e8"/>
+      <stop offset="1" stop-color="#8fc7c4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#dsea)"/>
+  <path d="M20 206 Q100 190 180 206 T340 200 T380 206 V260 H0Z" fill="#6fb3b0"/>
+  <path d="M112 226 Q180 176 260 160" fill="none" stroke="#4a8b96" stroke-width="12" stroke-linecap="round" opacity="0.35"/>
+  <g transform="rotate(-22 200 140)">
+    <path d="M70 150 C96 108 160 92 230 104 C272 112 308 132 332 158 C292 168 250 172 210 170 C164 168 112 164 70 150Z" fill="#5c8fa0"/>
+    <path d="M126 106 C142 78 164 68 176 62 C176 82 170 98 160 112Z" fill="#5c8fa0"/>
+    <path d="M64 150 C34 130 24 110 22 92 C44 106 60 126 86 136Z" fill="#5c8fa0"/>
+    <path d="M60 158 C40 158 24 148 16 134 C34 132 52 138 66 146Z" fill="#5c8fa0"/>
+    <path d="M160 148 C210 156 264 154 312 140 C280 160 214 166 164 160Z" fill="#d8eef0" opacity="0.8"/>
+    <path d="M312 144 C326 144 336 148 344 154 C332 158 320 158 308 154Z" fill="#5c8fa0"/>
+    <circle cx="294" cy="132" r="6" fill="#1b2b1f"/>
+    <circle cx="295" cy="131" r="2" fill="#faf6ec"/>
+    <path d="M320 148 C328 150 332 152 336 150" fill="none" stroke="#2f6270" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.5">
+    <path d="M48 226 q14 -8 28 0"/>
+    <path d="M306 232 q14 -8 28 0"/>
+  </g>
+</svg>

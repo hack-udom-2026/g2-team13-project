@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="เต่าทะเล">
+  <rect width="400" height="260" fill="#d8f0e0"/>
+  <path d="M0 210 Q100 190 200 208 T400 204 V260 H0Z" fill="#95d5b2"/>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.6">
+    <path d="M40 228 q14 -8 28 0"/>
+    <path d="M320 232 q14 -8 28 0"/>
+  </g>
+  <path d="M112 128 C88 102 60 104 48 122 C70 132 88 144 100 160Z" fill="#2d6a4f"/>
+  <path d="M256 90 C296 68 330 76 340 98 C314 102 286 108 264 122Z" fill="#2d6a4f"/>
+  <path d="M128 192 C108 218 82 226 66 218 C78 196 96 178 118 166Z" fill="#2d6a4f"/>
+  <path d="M258 194 C278 220 304 228 320 220 C308 198 290 180 268 168Z" fill="#2d6a4f"/>
+  <ellipse cx="200" cy="148" rx="96" ry="66" fill="#40916c"/>
+  <ellipse cx="200" cy="148" rx="76" ry="50" fill="#52b788"/>
+  <g fill="none" stroke="#2d6a4f" stroke-width="5">
+    <path d="M200 98 V198"/>
+    <path d="M148 116 L252 180"/>
+    <path d="M148 180 L252 116"/>
+    <ellipse cx="200" cy="148" rx="44" ry="28"/>
+  </g>
+  <circle cx="318" cy="142" r="34" fill="#52b788"/>
+  <ellipse cx="328" cy="140" rx="26" ry="22" fill="#40916c"/>
+  <circle cx="332" cy="130" r="5" fill="#1b4332"/>
+  <circle cx="333" cy="129" r="2" fill="#faf6ec"/>
+  <path d="M302 164 C316 174 330 172 342 162 C330 178 310 178 298 168Z" fill="#f4a261"/>
+</svg>

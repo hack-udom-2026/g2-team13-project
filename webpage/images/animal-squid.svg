@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ปลาหมึก">
+  <defs>
+    <linearGradient id="qsea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8f0e0"/>
+      <stop offset="1" stop-color="#8fc7bc"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" fill="url(#qsea)"/>
+  <g transform="translate(200 122)">
+    <path d="M0 -86 C44 -62 62 -18 54 26 C48 56 28 72 0 78 C-28 72 -48 56 -54 26 C-62 -18 -44 -62 0 -86Z" fill="#e07a5f"/>
+    <path d="M0 -86 C26 -66 42 -34 46 0 C34 10 20 12 0 10 C-20 12 -34 10 -46 0 C-42 -34 -26 -66 0 -86Z" fill="#f2a488"/>
+    <circle cx="0" cy="4" r="8" fill="#3d405b"/>
+    <path d="M-46 24 C-56 38 -48 52 -36 60 M-24 56 C-32 76 -16 90 0 92 M0 68 C0 86 0 98 0 108 M24 56 C32 76 16 90 0 92 M46 24 C56 38 48 52 36 60 M-12 70 C-18 86 -8 96 4 98 M12 70 C18 86 8 96 -4 98" fill="none" stroke="#e07a5f" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <g fill="#f2a488">
+    <ellipse cx="146" cy="132" rx="14" ry="7" transform="rotate(-32 146 132)"/>
+    <ellipse cx="254" cy="132" rx="14" ry="7" transform="rotate(32 254 132)"/>
+  </g>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.6">
+    <circle cx="76" cy="62" r="7"/>
+    <circle cx="98" cy="40" r="4"/>
+    <circle cx="320" cy="74" r="6"/>
+    <circle cx="338" cy="54" r="3"/>
+  </g>
+</svg>

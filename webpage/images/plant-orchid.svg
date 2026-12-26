@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="กล้วยไม้">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="240" rx="140" ry="16" fill="#cde7d5"/>
+  <path d="M200 236 C196 180 206 130 200 84" fill="none" stroke="#2d6a4f" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200 200 C150 190 128 160 124 132 C160 138 186 160 200 190Z" fill="#52b788"/>
+  <path d="M200 216 C246 208 268 182 274 154 C240 158 214 178 200 206Z" fill="#40916c"/>
+  <g transform="translate(200 88)">
+    <g fill="#c77dff">
+      <ellipse cx="0" cy="-40" rx="17" ry="34"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="14" fill="#f4c430"/>
+    <circle cx="0" cy="0" r="6" fill="#e76f51"/>
+  </g>
+  <g transform="translate(140 150) scale(0.62)">
+    <g fill="#e0aaff">
+      <ellipse cx="0" cy="-40" rx="17" ry="34"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="14" fill="#f4c430"/>
+  </g>
+  <g transform="translate(262 132) scale(0.55)">
+    <g fill="#e0aaff">
+      <ellipse cx="0" cy="-40" rx="17" ry="34"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-40" rx="17" ry="34" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="14" fill="#f4c430"/>
+  </g>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="มะพร้าว">
+  <rect width="400" height="260" fill="#d8f0e0"/>
+  <path d="M0 212 Q100 196 200 212 T400 206 V260 H0Z" fill="#95d5b2"/>
+  <path d="M150 236 C168 170 178 104 214 62" fill="none" stroke="#8b5e34" stroke-width="13" stroke-linecap="round"/>
+  <g fill="none" stroke="#2d6a4f" stroke-width="8" stroke-linecap="round">
+    <path d="M214 62 C170 70 128 94 108 132"/>
+    <path d="M214 62 C208 100 184 132 152 150"/>
+    <path d="M214 62 C250 86 274 122 280 160"/>
+    <path d="M214 62 C262 60 310 78 342 108"/>
+    <path d="M214 62 C228 30 258 14 294 16"/>
+  </g>
+  <g fill="#52b788">
+    <ellipse cx="202" cy="66" rx="10" ry="6" transform="rotate(30 202 66)"/>
+    <ellipse cx="228" cy="66" rx="10" ry="6" transform="rotate(-30 228 66)"/>
+    <ellipse cx="214" cy="52" rx="10" ry="6"/>
+  </g>
+  <g fill="#8b5e34">
+    <circle cx="196" cy="80" r="15"/>
+    <circle cx="220" cy="82" r="15"/>
+    <circle cx="208" cy="96" r="14"/>
+  </g>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.6">
+    <path d="M60 228 q14 -8 28 0"/>
+    <path d="M310 234 q14 -8 28 0"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="กวาง">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="238" rx="170" ry="18" fill="#b7e4c7"/>
+  <g fill="none" stroke="#6f4a28" stroke-width="6" stroke-linecap="round">
+    <path d="M146 206 L136 238 M188 206 L192 238 M238 206 L232 238 M274 206 L282 238"/>
+  </g>
+  <ellipse cx="208" cy="176" rx="94" ry="46" fill="#b08968"/>
+  <path d="M118 162 C94 146 84 132 84 116 C100 120 116 130 128 144Z" fill="#b08968"/>
+  <ellipse cx="238" cy="174" rx="90" ry="38" fill="#c49a6c"/>
+  <g fill="#faf6ec" opacity="0.8">
+    <circle cx="196" cy="164" r="5"/>
+    <circle cx="224" cy="156" r="4"/>
+    <circle cx="250" cy="168" r="5"/>
+    <circle cx="274" cy="160" r="4"/>
+  </g>
+  <path d="M292 148 C304 122 322 112 340 116 L346 146 C334 154 316 160 300 168Z" fill="#b08968"/>
+  <ellipse cx="330" cy="132" rx="30" ry="26" fill="#c49a6c"/>
+  <ellipse cx="354" cy="140" rx="18" ry="14" fill="#b08968"/>
+  <path d="M310 112 C304 82 300 62 292 42 M318 112 C320 84 322 64 330 44" fill="none" stroke="#6f4a28" stroke-width="5" stroke-linecap="round"/>
+  <path d="M292 64 L274 50 M300 82 L280 76 M330 68 L346 54 M324 88 L344 84" fill="none" stroke="#6f4a28" stroke-width="5" stroke-linecap="round"/>
+  <path d="M302 118 C292 108 284 106 276 110 C284 118 292 124 302 124Z" fill="#b08968"/>
+  <circle cx="342" cy="126" r="4" fill="#1b4332"/>
+  <circle cx="352" cy="144" r="4" fill="#2b2b2b"/>
+  <path d="M118 170 C104 176 96 186 96 196 C108 192 118 184 126 174Z" fill="#faf6ec"/>
+</svg>

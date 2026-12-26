@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="เพนกวิน">
+  <rect width="400" height="260" fill="#d8f0e0"/>
+  <ellipse cx="200" cy="236" rx="180" ry="26" fill="#faf6ec"/>
+  <ellipse cx="200" cy="150" rx="62" ry="82" fill="#1b2a2f"/>
+  <ellipse cx="200" cy="164" rx="40" ry="60" fill="#faf6ec"/>
+  <circle cx="200" cy="82" r="42" fill="#1b2a2f"/>
+  <path d="M180 86 C168 100 166 122 174 140 C180 124 184 108 188 92Z" fill="#faf6ec"/>
+  <path d="M220 86 C232 100 234 122 226 140 C220 124 216 108 212 92Z" fill="#faf6ec"/>
+  <path d="M200 92 L232 104 L200 116Z" fill="#f4a261"/>
+  <circle cx="184" cy="74" r="6" fill="#faf6ec"/>
+  <circle cx="216" cy="74" r="6" fill="#faf6ec"/>
+  <circle cx="185" cy="74" r="3" fill="#1b2a2f"/>
+  <circle cx="215" cy="74" r="3" fill="#1b2a2f"/>
+  <ellipse cx="166" cy="236" rx="26" ry="12" fill="#f4a261"/>
+  <ellipse cx="234" cy="236" rx="26" ry="12" fill="#f4a261"/>
+  <path d="M140 132 C120 150 120 182 138 198 C144 178 146 156 152 138Z" fill="#1b2a2f"/>
+  <path d="M260 132 C280 150 280 182 262 198 C256 178 254 156 248 138Z" fill="#1b2a2f"/>
+</svg>

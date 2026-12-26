@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ว่านหางจระเข้">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="238" rx="140" ry="16" fill="#cde7d5"/>
+  <path d="M200 228 L150 232 L164 196 H236 L250 232Z" fill="#d9a066"/>
+  <g fill="#52b788" stroke="#2d6a4f" stroke-width="4" stroke-linejoin="round">
+    <path d="M200 206 C160 184 132 146 128 100 C168 122 194 160 204 204Z"/>
+    <path d="M200 206 C240 184 268 146 272 100 C232 122 206 160 196 204Z"/>
+    <path d="M200 206 C176 170 168 122 176 74 C202 114 212 162 208 206Z"/>
+    <path d="M200 206 C224 170 232 122 224 74 C198 114 188 162 192 206Z"/>
+    <path d="M200 206 C190 172 190 134 200 98 C210 134 210 172 200 206Z" fill="#74c69d"/>
+    <path d="M200 206 C160 198 128 184 104 164 C138 158 176 174 200 198Z"/>
+    <path d="M200 206 C240 198 272 184 296 164 C262 158 224 174 200 198Z"/>
+  </g>
+  <g fill="none" stroke="#95d5b2" stroke-width="3" stroke-linecap="round">
+    <path d="M164 150 l8 -4 M152 170 l8 -4 M182 140 l6 -4 M236 150 l-8 -4 M248 170 l-8 -4 M218 140 l-6 -4"/>
+  </g>
+</svg>

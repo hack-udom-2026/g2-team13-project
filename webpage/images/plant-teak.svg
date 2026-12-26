@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ต้นสัก">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="240" rx="170" ry="18" fill="#b7e4c7"/>
+  <rect x="188" y="110" width="24" height="128" rx="6" fill="#8b5e34"/>
+  <path d="M200 160 L160 130 M200 148 L240 118" stroke="#8b5e34" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="150" cy="104" r="46" fill="#2d6a4f"/>
+  <circle cx="250" cy="98" r="50" fill="#40916c"/>
+  <circle cx="200" cy="72" r="56" fill="#52b788"/>
+  <circle cx="176" cy="118" r="36" fill="#40916c"/>
+  <circle cx="228" cy="122" r="38" fill="#2d6a4f"/>
+  <ellipse cx="120" cy="138" rx="18" ry="9" fill="#95d5b2" transform="rotate(-24 120 138)"/>
+  <ellipse cx="284" cy="130" rx="18" ry="9" fill="#95d5b2" transform="rotate(20 284 130)"/>
+</svg>

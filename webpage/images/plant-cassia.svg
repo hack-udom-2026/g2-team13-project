@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ราชพฤกษ์">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="240" rx="160" ry="18" fill="#cde7d5"/>
+  <rect x="188" y="122" width="24" height="112" rx="6" fill="#8b5e34"/>
+  <path d="M200 156 L150 126 M200 146 L254 116" stroke="#8b5e34" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="140" cy="100" r="44" fill="#40916c"/>
+  <circle cx="260" cy="94" r="46" fill="#2d6a4f"/>
+  <circle cx="200" cy="70" r="52" fill="#52b788"/>
+  <g fill="#f4c430">
+    <path d="M118 138 C104 168 108 202 120 216 C132 198 134 164 132 140Z"/>
+    <path d="M154 132 C144 164 150 198 164 212 C174 192 172 160 168 132Z"/>
+    <path d="M236 126 C228 158 236 194 250 208 C260 188 256 154 250 128Z"/>
+    <path d="M276 134 C270 164 278 196 292 208 C300 188 296 158 288 136Z"/>
+    <path d="M200 118 C192 150 200 184 212 198 C222 178 218 146 212 120Z"/>
+  </g>
+  <g fill="#cde7d5" opacity="0.6">
+    <circle cx="116" cy="196" r="7"/>
+    <circle cx="160" cy="188" r="6"/>
+    <circle cx="248" cy="184" r="7"/>
+    <circle cx="288" cy="190" r="6"/>
+  </g>
+</svg>

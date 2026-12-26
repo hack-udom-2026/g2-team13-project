@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ต้นเมเปิล">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="240" rx="150" ry="16" fill="#cde7d5"/>
+  <path d="M200 240 C186 184 168 132 130 92" fill="none" stroke="#8b5e34" stroke-width="12" stroke-linecap="round"/>
+  <path d="M156 126 C190 128 226 148 258 180" fill="none" stroke="#8b5e34" stroke-width="7" stroke-linecap="round"/>
+  <g transform="translate(110 78) rotate(-16)">
+    <path d="M0 0 L22 -8 L18 -32 L42 -24 L54 -48 L72 -24 L96 -32 L92 -8 L114 0 L92 8 L96 32 L72 24 L54 48 L42 24 L18 32 L22 8Z" fill="#e76f51"/>
+    <path d="M0 0 L54 -48 M0 0 L54 48 M0 0 L114 0" stroke="#c1442e" stroke-width="3" fill="none"/>
+  </g>
+  <g transform="translate(268 156) rotate(22) scale(0.72)">
+    <path d="M0 0 L22 -8 L18 -32 L42 -24 L54 -48 L72 -24 L96 -32 L92 -8 L114 0 L92 8 L96 32 L72 24 L54 48 L42 24 L18 32 L22 8Z" fill="#f4a261"/>
+    <path d="M0 0 L54 -48 M0 0 L54 48 M0 0 L114 0" stroke="#d9823c" stroke-width="3" fill="none"/>
+  </g>
+  <g transform="translate(170 180) rotate(48) scale(0.5)">
+    <path d="M0 0 L22 -8 L18 -32 L42 -24 L54 -48 L72 -24 L96 -32 L92 -8 L114 0 L92 8 L96 32 L72 24 L54 48 L42 24 L18 32 L22 8Z" fill="#f4c430"/>
+  </g>
+</svg>

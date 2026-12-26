@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="นกเงือก">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <circle cx="78" cy="58" r="34" fill="#b7e4c7" opacity="0.7"/>
+  <path d="M20 214 C120 200 280 200 380 214" fill="none" stroke="#8b5e34" stroke-width="10" stroke-linecap="round"/>
+  <path d="M26 200 C40 178 72 176 92 192 C74 202 44 206 26 200Z" fill="#52b788"/>
+  <path d="M330 202 C342 184 366 180 382 190 C370 202 348 208 330 202Z" fill="#52b788"/>
+  <path d="M186 132 C168 160 162 186 168 198 L206 198 C204 180 204 156 206 134Z" fill="#1b4332"/>
+  <ellipse cx="196" cy="150" rx="48" ry="62" fill="#1b4332" transform="rotate(-8 196 150)"/>
+  <path d="M196 168 C214 184 232 184 248 168 C242 194 212 200 196 190Z" fill="#faf6ec"/>
+  <path d="M186 92 C176 122 176 160 190 190" fill="none" stroke="#2d6a4f" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="228" cy="92" r="32" fill="#1b4332"/>
+  <path d="M252 84 C286 80 318 92 336 112 C312 118 278 114 254 104Z" fill="#f4c430"/>
+  <path d="M254 82 C270 62 292 58 306 68 C292 76 272 82 256 86Z" fill="#e76f51"/>
+  <circle cx="240" cy="86" r="6" fill="#f4c430"/>
+  <circle cx="241" cy="86" r="3" fill="#1b4332"/>
+</svg>

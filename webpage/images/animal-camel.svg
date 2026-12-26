@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="อูฐ">
+  <rect width="400" height="260" fill="#fdf4dc"/>
+  <ellipse cx="200" cy="236" rx="170" ry="18" fill="#f0deb8"/>
+  <rect x="138" y="188" width="24" height="52" rx="10" fill="#d4a373"/>
+  <rect x="172" y="190" width="24" height="50" rx="10" fill="#d4a373"/>
+  <rect x="230" y="188" width="24" height="52" rx="10" fill="#d4a373"/>
+  <rect x="264" y="190" width="24" height="50" rx="10" fill="#d4a373"/>
+  <ellipse cx="200" cy="158" rx="88" ry="42" fill="#d4a373"/>
+  <path d="M138 140 C146 92 190 84 200 122 C214 84 256 94 262 140Z" fill="#c9975f"/>
+  <path d="M276 150 C300 140 312 112 314 78 C316 58 300 48 288 58 C280 68 282 86 282 104 C280 124 272 138 258 148Z" fill="#d4a373"/>
+  <ellipse cx="300" cy="54" rx="30" ry="20" fill="#d4a373" transform="rotate(-10 300 54)"/>
+  <path d="M282 40 L274 22 L290 34Z" fill="#b5834f"/>
+  <path d="M318 38 L326 22 L330 44Z" fill="#b5834f"/>
+  <circle cx="306" cy="48" r="4" fill="#1b2b1f"/>
+  <ellipse cx="326" cy="58" rx="10" ry="6" fill="#b5834f"/>
+  <ellipse cx="124" cy="146" rx="24" ry="12" fill="#c9975f" transform="rotate(20 124 146)"/>
+  <path d="M102 152 C90 168 90 190 98 204" fill="none" stroke="#b5834f" stroke-width="6" stroke-linecap="round"/>
+</svg>

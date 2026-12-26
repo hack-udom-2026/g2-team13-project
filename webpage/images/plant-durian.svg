@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ทุเรียน">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="240" rx="150" ry="16" fill="#cde7d5"/>
+  <path d="M176 240 C184 190 196 150 200 118" fill="none" stroke="#8b5e34" stroke-width="12" stroke-linecap="round"/>
+  <path d="M200 162 C160 150 132 160 114 184 C148 190 178 182 198 172Z" fill="#40916c"/>
+  <path d="M202 154 C240 142 270 152 286 176 C252 182 222 174 202 164Z" fill="#52b788"/>
+  <g transform="translate(214 162)">
+    <ellipse cx="0" cy="0" rx="62" ry="74" fill="#6a994e"/>
+    <g fill="#386641">
+      <path d="M-52 -30 L-34 -12 L-40 10Z"/>
+      <path d="M-30 -62 L-14 -40 L-8 -62Z"/>
+      <path d="M6 -78 L10 -50 L22 -66Z"/>
+      <path d="M40 -58 L26 -36 L44 -38Z"/>
+      <path d="M60 -18 L38 -8 L56 6Z"/>
+      <path d="M-62 14 L-38 12 L-48 34Z"/>
+      <path d="M-44 44 L-22 30 L-28 56Z"/>
+      <path d="M-10 64 L-6 40 L8 62Z"/>
+      <path d="M28 68 L22 44 L40 58Z"/>
+      <path d="M62 28 L40 26 L52 46Z"/>
+      <path d="M0 -18 L14 2 L0 22 L-14 2Z"/>
+    </g>
+  </g>
+</svg>

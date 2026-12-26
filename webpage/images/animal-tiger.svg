@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="เสือโคร่ง">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="234" rx="160" ry="18" fill="#cde7d5"/>
+  <path d="M118 156 C84 160 72 186 64 214 C82 210 100 194 110 174Z" fill="#f4a261"/>
+  <g fill="#2b2b2b">
+    <path d="M84 174 L98 170 L92 184Z"/>
+    <path d="M72 190 L86 188 L80 200Z"/>
+  </g>
+  <rect x="132" y="190" width="28" height="48" rx="12" fill="#f4a261"/>
+  <rect x="228" y="190" width="28" height="48" rx="12" fill="#f4a261"/>
+  <ellipse cx="196" cy="170" rx="92" ry="52" fill="#f4a261"/>
+  <g fill="#2b2b2b">
+    <path d="M140 128 L152 168 L130 164Z"/>
+    <path d="M176 118 L184 164 L162 158Z"/>
+    <path d="M214 120 L220 164 L198 160Z"/>
+    <path d="M250 134 L252 170 L232 164Z"/>
+  </g>
+  <circle cx="292" cy="140" r="46" fill="#f4a261"/>
+  <path d="M256 108 L274 82 L282 112Z" fill="#f4a261"/>
+  <path d="M328 108 L310 82 L302 112Z" fill="#f4a261"/>
+  <g fill="#2b2b2b">
+    <path d="M258 132 L278 138 L260 146Z"/>
+    <path d="M326 132 L306 138 L324 146Z"/>
+    <path d="M284 104 L288 120 L278 114Z"/>
+    <path d="M300 104 L296 120 L306 114Z"/>
+  </g>
+  <circle cx="276" cy="134" r="6" fill="#faf6ec"/>
+  <circle cx="308" cy="134" r="6" fill="#faf6ec"/>
+  <circle cx="277" cy="134" r="3" fill="#2b2b2b"/>
+  <circle cx="307" cy="134" r="3" fill="#2b2b2b"/>
+  <path d="M280 164 C288 172 296 172 304 164 C298 180 286 180 280 164Z" fill="#faf6ec"/>
+  <path d="M286 160 L292 166 L298 160Z" fill="#e76f51"/>
+</svg>

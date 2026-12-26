@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Biodiversity | BIO Track</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a class="logo" href="index.html">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+        <path d="M12 21C4.5 15.5 3.5 8.5 12 3c8.5 5.5 7.5 12.5 0 18Z" fill="#2d6a4f"/>
+        <path d="M12 20V6" stroke="#faf6ec" stroke-width="1.6" stroke-linecap="round"/>
+      </svg>
+      BIO<span class="accent">Track</span>
+    </a>
+    <div class="nav-right">
+      <nav class="menu">
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="explore.html" class="active">EXPLORE</a>
+        <a href="map.html">GLOBAL MAP</a>
+        <a href="stats.html">STATS</a>
+        <a href="knowledge.html">KNOWLEDGE</a>
+      </nav>
+      <a class="btn btn-small" href="login.html">เข้าสู่ระบบ</a>
+    </div>
+  </header>
+
+  <main class="explore-page">
+    <section class="explore-head">
+      <span class="hero-tag">สำรวจธรรมชาติ</span>
+      <h1>Explore <span class="accent">Biodiversity</span></h1>
+      <p>ค้นพบพืชและสัตว์หลากหลายชนิด พร้อมความรู้เบื้องต้นเกี่ยวกับสิ่งมีชีวิตเหล่านั้น</p>
+      <nav class="jump-links" aria-label="หมวดหมู่">
+        <a href="#search">ค้นหาสิ่งมีชีวิต</a>
+        <a href="#plants">Plants</a>
+        <a href="#animals">Animals</a>
+        <a href="#identify">จำแนกจากภาพ</a>
+        <a href="#tools">เครื่องมือสำรวจ</a>
+      </nav>
+    </section>
+
+    <section id="search" class="search-section">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <circle cx="10.5" cy="10.5" r="6" fill="none" stroke="currentColor" stroke-width="2.2"/>
+          <path d="m15 15 5.5 5.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <input id="species-search-input" type="search" placeholder="ค้นหาชื่อพืชหรือสัตว์ เช่น บัวหลวง, ช้าง, Nelumbo" aria-label="ค้นหาสิ่งมีชีวิต">
+      </div>
+      <p id="search-status" class="search-status"></p>
+    </section>
+
+    <section id="plants" class="category">
+      <div class="category-head">
+        <h2>Plants <span>ข้อมูลพืช</span></h2>
+        <p>รู้จักพืชหลากหลายชนิด ทั้งพืชน้ำ พืชดอก และพืชทะเลทราย</p>
+      </div>
+      <div id="plants-grid" class="species-grid">
+        <p class="loading-text">กำลังโหลดข้อมูล...</p>
+      </div>
+    </section>
+
+    <section id="animals" class="category">
+      <div class="category-head">
+        <h2>Animals <span>ข้อมูลสัตว์</span></h2>
+        <p>สำรวจสัตว์บก สัตว์ปีก และสัตว์ทะเลที่สำคัญในระบบนิเวศ</p>
+      </div>
+      <div id="animals-grid" class="species-grid">
+        <p class="loading-text">กำลังโหลดข้อมูล...</p>
+      </div>
+    </section>
+
+    <section id="identify" class="identify-section">
+      <div class="category-head">
+        <h2>Photo Identify <span>จำแนกสิ่งมีชีวิตจากภาพถ่าย</span></h2>
+        <p>อัปโหลดรูปภาพพืชหรือสัตว์ เพื่อให้ระบบช่วยจำแนกชนิดของสิ่งมีชีวิต</p>
+      </div>
+
+      <div class="identify-card">
+        <label class="upload-zone" for="identify-file">
+          <svg viewBox="0 0 24 24" width="34" height="34" aria-hidden="true">
+            <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <strong>เลือกรูปภาพเพื่อจำแนก</strong>
+          <span>รองรับไฟล์ JPG หรือ PNG ขนาดไม่เกิน 5 MB</span>
+          <input id="identify-file" type="file" accept="image/*">
+        </label>
+
+        <div id="identify-preview" class="identify-preview" hidden>
+          <img id="identify-image" alt="ภาพที่อัปโหลด">
+          <div class="identify-actions">
+            <button id="identify-btn" class="btn" type="button">จำแนกชนิด</button>
+            <button id="identify-reset" class="btn btn-ghost" type="button">เลือกรูปใหม่</button>
+          </div>
+        </div>
+
+        <p id="identify-error" class="form-error" hidden></p>
+        <div id="identify-result" class="identify-result" hidden></div>
+      </div>
+    </section>
+
+    <section id="tools" class="tools-section">
+      <div class="category-head">
+        <h2>เครื่องมือสำรวจ</h2>
+      </div>
+      <div class="feature-grid">
+        <a id="species-search" class="feature-card feature-link" href="#search">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28">
+              <circle cx="10.5" cy="10.5" r="6" fill="none" stroke="#2d6a4f" stroke-width="2.2"/>
+              <path d="m15 15 5.5 5.5" stroke="#2d6a4f" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <h2>Species Search</h2>
+          <p>ค้นหาและจำแนกชนิดสิ่งมีชีวิตได้อย่างรวดเร็วจากชื่อหรือภาพถ่าย</p>
+        </a>
+
+        <a id="nature-knowledge" class="feature-card feature-link" href="knowledge.html">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28">
+              <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v17H6.5A2.5 2.5 0 0 0 4 22V5.5Z" fill="#2d6a4f"/>
+              <path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v17h4.5A2.5 2.5 0 0 1 20 22V5.5Z" fill="#52b788"/>
+            </svg>
+          </span>
+          <h2>Nature Knowledge</h2>
+          <p>แหล่งความรู้เกี่ยวกับธรรมชาติ ระบบนิเวศ และการอนุรักษ์ความหลากหลายทางชีวภาพ</p>
+        </a>
+
+        <a id="biodiversity-map" class="feature-card feature-link" href="map.html">
+          <span class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="28" height="28">
+              <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="#2d6a4f"/>
+              <circle cx="12" cy="10" r="2.6" fill="#faf6ec"/>
+            </svg>
+          </span>
+          <h2>Biodiversity Map</h2>
+          <p>แสดงตำแหน่งและข้อมูลการพบสิ่งมีชีวิตผ่านแผนที่ ช่วยให้เห็นการกระจายตัวของพืชและสัตว์</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

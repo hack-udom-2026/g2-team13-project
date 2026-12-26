@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="มะเขือเทศ">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="238" rx="150" ry="18" fill="#cde7d5"/>
+  <path d="M200 236 C198 184 202 136 200 84" fill="none" stroke="#40916c" stroke-width="8" stroke-linecap="round"/>
+  <path d="M186 100 L200 84 L214 100" fill="none" stroke="#8b5e34" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#52b788">
+    <path d="M200 160 C160 156 130 132 116 100 C158 102 188 124 200 150Z"/>
+    <path d="M200 176 C242 172 272 148 286 116 C244 118 214 140 200 166Z"/>
+    <path d="M200 120 C174 110 156 92 148 70 C174 76 194 92 200 112Z"/>
+    <path d="M200 112 C226 102 246 86 256 64 C230 70 210 86 200 104Z"/>
+  </g>
+  <g fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round">
+    <path d="M196 146 C172 126 150 112 130 102"/>
+    <path d="M204 162 C228 142 250 128 272 118"/>
+  </g>
+  <g>
+    <circle cx="136" cy="176" r="27" fill="#e63946"/>
+    <circle cx="200" cy="190" r="31" fill="#f44336"/>
+    <circle cx="266" cy="170" r="26" fill="#e63946"/>
+    <path d="M136 150 l10 8 l-10 8 l-8 -8Z" fill="#2d6a4f"/>
+    <path d="M200 160 l12 9 l-12 9 l-10 -9Z" fill="#2d6a4f"/>
+    <path d="M266 146 l10 7 l-10 7 l-8 -7Z" fill="#2d6a4f"/>
+    <ellipse cx="126" cy="168" rx="8" ry="12" fill="#faf6ec" opacity="0.35"/>
+    <ellipse cx="190" cy="180" rx="9" ry="14" fill="#faf6ec" opacity="0.35"/>
+    <ellipse cx="256" cy="162" rx="8" ry="12" fill="#faf6ec" opacity="0.35"/>
+  </g>
+</svg>

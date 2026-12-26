@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ช้างเอเชีย">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <circle cx="70" cy="54" r="34" fill="#b7e4c7" opacity="0.6"/>
+  <ellipse cx="200" cy="236" rx="170" ry="22" fill="#b7e4c7"/>
+  <rect x="148" y="186" width="40" height="52" rx="12" fill="#75808f"/>
+  <rect x="212" y="186" width="40" height="52" rx="12" fill="#75808f"/>
+  <ellipse cx="196" cy="156" rx="88" ry="62" fill="#8d99ae"/>
+  <circle cx="286" cy="132" r="48" fill="#8d99ae"/>
+  <path d="M318 130 C338 160 326 196 312 214 C304 222 292 214 298 200 C312 176 310 152 302 136Z" fill="#8d99ae"/>
+  <ellipse cx="262" cy="120" rx="30" ry="40" fill="#adb5bd"/>
+  <path d="M300 158 C312 172 308 186 300 190 C294 180 292 168 294 158Z" fill="#faf6ec"/>
+  <circle cx="296" cy="118" r="5" fill="#1b4332"/>
+  <path d="M270 196 C274 214 266 226 258 228" fill="none" stroke="#8d99ae" stroke-width="6" stroke-linecap="round"/>
+</svg>

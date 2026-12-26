@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="จระเข้">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <path d="M0 210 Q100 196 200 210 T400 206 V260 H0Z" fill="#95d5b2"/>
+  <g fill="#2d6a4f">
+    <path d="M108 176 L120 150 L132 176Z"/>
+    <path d="M144 168 L158 142 L170 168Z"/>
+    <path d="M184 166 L198 140 L210 166Z"/>
+    <path d="M224 168 L238 144 L250 168Z"/>
+  </g>
+  <path d="M74 196 C52 188 30 196 16 208 C40 212 62 212 84 204Z" fill="#40916c"/>
+  <path d="M70 172 C114 148 246 148 306 166 C326 174 334 190 318 198 C252 212 124 208 74 194Z" fill="#40916c"/>
+  <path d="M96 176 C146 160 236 158 294 172 C240 178 148 180 96 176Z" fill="#52b788"/>
+  <path d="M296 164 C320 152 350 152 372 160 C380 164 378 174 368 178 C346 186 316 186 298 176Z" fill="#40916c"/>
+  <path d="M320 166 C338 160 356 160 368 164" fill="none" stroke="#2d6a4f" stroke-width="3"/>
+  <path d="M310 182 L338 180 L332 190 L306 190Z" fill="#faf6ec"/>
+  <circle cx="310" cy="158" r="6" fill="#f4c430"/>
+  <circle cx="311" cy="158" r="3" fill="#1b2b1f"/>
+  <path d="M104 196 L98 214 L120 212 L126 198Z" fill="#2d6a4f"/>
+  <path d="M262 198 L258 216 L280 214 L286 196Z" fill="#2d6a4f"/>
+  <path d="M148 202 L144 218 L166 216 L170 200Z" fill="#2d6a4f"/>
+  <path d="M0 232 Q60 220 120 232 T240 232 T360 230 T400 232" fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.6"/>
+</svg>

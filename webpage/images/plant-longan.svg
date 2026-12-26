@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ลำไย">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="240" rx="150" ry="16" fill="#cde7d5"/>
+  <path d="M60 60 C140 70 220 110 272 168" fill="none" stroke="#8b5e34" stroke-width="9" stroke-linecap="round"/>
+  <path d="M180 116 C206 96 236 92 262 102" fill="none" stroke="#8b5e34" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#40916c">
+    <ellipse cx="124" cy="82" rx="36" ry="12" transform="rotate(28 124 82)"/>
+    <ellipse cx="160" cy="136" rx="34" ry="11" transform="rotate(-22 160 136)"/>
+    <ellipse cx="226" cy="92" rx="32" ry="11" transform="rotate(-30 226 92)"/>
+    <ellipse cx="286" cy="196" rx="34" ry="11" transform="rotate(-14 286 196)"/>
+  </g>
+  <g fill="#c9964b" stroke="#a47532" stroke-width="2">
+    <circle cx="244" cy="140" r="17"/>
+    <circle cx="272" cy="150" r="17"/>
+    <circle cx="256" cy="168" r="17"/>
+    <circle cx="286" cy="176" r="17"/>
+    <circle cx="232" cy="170" r="17"/>
+    <circle cx="270" cy="198" r="17"/>
+  </g>
+  <g fill="#faf6ec" opacity="0.7">
+    <circle cx="240" cy="134" r="4"/>
+    <circle cx="268" cy="144" r="4"/>
+    <circle cx="252" cy="162" r="4"/>
+    <circle cx="282" cy="170" r="4"/>
+  </g>
+</svg>

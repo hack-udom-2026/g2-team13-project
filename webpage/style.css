@@ -15,6 +15,10 @@
   box-sizing: border-box;
 }
 
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   font-family: "Segoe UI", "Noto Sans Thai", "Leelawadee UI", system-ui, sans-serif;
@@ -71,7 +75,8 @@ body {
   transition: color 0.2s, border-color 0.2s;
 }
 
-.menu a:hover {
+.menu a:hover,
+.menu a.active {
   color: var(--green-bright);
   border-bottom-color: var(--green-bright);
 }
@@ -353,4 +358,1100 @@ body {
 .auth-links a:hover,
 .auth-single a:hover {
   color: var(--green-bright);
+}
+
+/* หน้าเกี่ยวกับเรา */
+
+.about-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 56px 5vw 80px;
+}
+
+.about-head {
+  text-align: center;
+  margin-bottom: 44px;
+}
+
+.about-head h1 {
+  margin: 18px 0 10px;
+  font-size: clamp(2rem, 4.4vw, 3rem);
+  font-weight: 800;
+}
+
+.about-head h1 .accent {
+  color: var(--green-bright);
+}
+
+.about-head p {
+  margin: 0;
+  color: var(--text-soft);
+  font-size: 1.05rem;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.info-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 30px 28px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.info-card h2 {
+  margin: 0 0 14px;
+  font-size: 1.2rem;
+  color: var(--green-mid);
+}
+
+.info-card p {
+  margin: 0;
+  line-height: 1.85;
+  color: var(--text-soft);
+}
+
+.objectives {
+  margin: 0;
+  padding-left: 22px;
+  line-height: 1.9;
+  color: var(--text-soft);
+}
+
+.objectives li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 720px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page {
+    padding: 40px 5vw 60px;
+  }
+}
+
+/* หน้า Explore Biodiversity */
+
+.explore-page {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 56px 5vw 80px;
+}
+
+.explore-head {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.explore-head h1 {
+  margin: 18px 0 10px;
+  font-size: clamp(2rem, 4.4vw, 3rem);
+  font-weight: 800;
+}
+
+.explore-head h1 .accent {
+  color: var(--green-bright);
+}
+
+.explore-head p {
+  margin: 0 auto 22px;
+  max-width: 560px;
+  color: var(--text-soft);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.jump-links a {
+  padding: 8px 18px;
+  border: 1.5px solid var(--mint);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--green-dark);
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.jump-links a:hover {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: var(--mint);
+}
+
+.category {
+  margin-bottom: 52px;
+  scroll-margin-top: 90px;
+}
+
+.category-head {
+  margin-bottom: 22px;
+}
+
+.category-head h2 {
+  margin: 0 0 8px;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.category-head h2 span {
+  margin-left: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--green-mid);
+}
+
+.category-head p {
+  margin: 0;
+  color: var(--text-soft);
+}
+
+.species-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.species-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.species-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 36px rgba(27, 67, 50, 0.13);
+}
+
+.species-img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.species-info {
+  padding: 22px 22px 26px;
+}
+
+.species-info h3 {
+  margin: 0 0 4px;
+  font-size: 1.2rem;
+}
+
+.sci-name {
+  margin: 0 0 12px;
+  font-style: italic;
+  font-size: 0.88rem;
+  color: var(--green-bright);
+  font-weight: 600;
+}
+
+.species-info p:last-child {
+  margin: 0;
+  line-height: 1.8;
+  color: var(--text-soft);
+  font-size: 0.95rem;
+}
+
+.tools-section {
+  scroll-margin-top: 90px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.feature-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 30px 28px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+  scroll-margin-top: 100px;
+}
+
+.feature-wide {
+  grid-column: 1 / -1;
+}
+
+.feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 16px;
+  border-radius: 16px;
+  background: var(--mint-soft);
+}
+
+.feature-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+  color: var(--green-mid);
+}
+
+.feature-card p {
+  margin: 0;
+  line-height: 1.85;
+  color: var(--text-soft);
+}
+
+@media (max-width: 900px) {
+  .species-grid,
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .feature-grid,
+  .species-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .explore-page {
+    padding: 40px 5vw 60px;
+  }
+}
+
+/* ระบบค้นหาในหน้า Explore */
+
+.search-section {
+  margin-bottom: 44px;
+  scroll-margin-top: 100px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 14px 22px;
+  background: var(--white);
+  border: 1.5px solid var(--mint);
+  border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+  color: var(--green-mid);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-box:focus-within {
+  border-color: var(--green-bright);
+  box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.2);
+}
+
+.search-box svg {
+  flex-shrink: 0;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 1rem;
+  color: var(--green-dark);
+  outline: none;
+}
+
+.search-box input::placeholder {
+  color: #9db8aa;
+}
+
+.search-status {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
+.loading-text {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 24px 0;
+  text-align: center;
+  color: var(--text-soft);
+}
+
+/* อัปโหลดภาพถ่ายเพื่อจำแนกชนิด */
+
+.identify-section {
+  margin-bottom: 52px;
+  scroll-margin-top: 90px;
+}
+
+.identify-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.upload-zone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 36px 20px;
+  border: 2px dashed var(--mint);
+  border-radius: 16px;
+  background: #fcfbf6;
+  color: var(--green-mid);
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.upload-zone:hover,
+.upload-zone:focus-within {
+  border-color: var(--green-bright);
+  background: var(--mint-soft);
+}
+
+.upload-zone strong {
+  font-size: 1.05rem;
+  color: var(--green-dark);
+}
+
+.upload-zone span {
+  font-size: 0.88rem;
+  color: var(--text-soft);
+}
+
+.upload-zone input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.identify-preview {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.identify-preview img {
+  max-width: 100%;
+  max-height: 320px;
+  border-radius: 16px;
+  border: 1px solid var(--mint);
+}
+
+.identify-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-ghost {
+  background: var(--white);
+  color: var(--green-dark);
+  border: 1.5px solid var(--mint);
+}
+
+.btn-ghost:hover {
+  background: var(--mint-soft);
+  color: var(--green-dark);
+  box-shadow: none;
+}
+
+.identify-result {
+  margin-top: 22px;
+  padding: 22px;
+  border-radius: 16px;
+  background: var(--mint-soft);
+  border: 1px solid var(--mint);
+}
+
+.identify-result-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.identify-result-head img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--mint);
+  background: var(--white);
+  flex-shrink: 0;
+}
+
+.identify-result h3 {
+  margin: 6px 0 2px;
+  font-size: 1.25rem;
+}
+
+.identify-result p {
+  margin: 6px 0;
+  line-height: 1.7;
+  color: var(--text-soft);
+}
+
+.demo-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: #f4c430;
+  color: #6f4a28;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.identify-result .confidence {
+  font-weight: 700;
+  color: var(--green-mid);
+}
+
+.identify-result .identify-note {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--mint);
+  font-size: 0.85rem;
+  color: var(--green-mid);
+}
+
+.feature-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.feature-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 36px rgba(27, 67, 50, 0.13);
+}
+
+/* ปุ่มตัวกรอง */
+
+.jump-links button {
+  padding: 8px 18px;
+  border: 1.5px solid var(--mint);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--green-dark);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.jump-links button:hover,
+.jump-links a.active,
+.jump-links button.active {
+  background: var(--green-dark);
+  border-color: var(--green-dark);
+  color: var(--mint);
+}
+
+/* หน้า Global Map */
+
+.map-page {
+  max-width: 1180px;
+}
+
+.map-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.map-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.map-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 0 6px;
+}
+
+.map-legend {
+  display: flex;
+  gap: 16px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.map-legend span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.legend-dot.plant {
+  background: var(--green-bright);
+}
+
+.legend-dot.animal {
+  background: var(--green-dark);
+}
+
+.map-count {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.map-canvas {
+  position: relative;
+  aspect-ratio: 2 / 1;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--mint);
+}
+
+.world-map {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.map-markers {
+  position: absolute;
+  inset: 0;
+}
+
+.map-marker {
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--white);
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(27, 67, 50, 0.35);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.map-marker.plant {
+  background: var(--green-bright);
+}
+
+.map-marker.animal {
+  background: var(--green-dark);
+}
+
+.map-marker:hover,
+.map-marker.active {
+  transform: scale(1.45);
+  z-index: 2;
+  box-shadow: 0 0 0 4px rgba(82, 183, 136, 0.3);
+}
+
+.map-side {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.map-detail-card,
+.map-list-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.map-detail-card h3,
+.map-list-card h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  color: var(--green-mid);
+}
+
+.map-detail-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-soft);
+}
+
+.map-detail-card.has-spot h3 {
+  margin-top: 8px;
+  font-size: 1.25rem;
+  color: var(--green-dark);
+}
+
+.sighting-detail-img {
+  display: block;
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 14px;
+  margin-bottom: 12px;
+}
+
+.category-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.category-badge.plant {
+  background: var(--mint-soft);
+  color: var(--green-mid);
+}
+
+.category-badge.animal {
+  background: var(--green-dark);
+  color: var(--mint);
+}
+
+.map-detail-card .sci-name {
+  margin: 0 0 8px;
+}
+
+.map-detail-card .sighting-place {
+  margin: 0 0 4px;
+  font-weight: 700;
+  color: var(--green-dark);
+}
+
+.map-detail-card .sighting-meta {
+  font-size: 0.82rem;
+}
+
+.sighting-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 360px;
+  overflow-y: auto;
+}
+
+.sighting-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid var(--mint);
+  border-radius: 12px;
+  background: #fcfbf6;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  color: var(--green-dark);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.sighting-item:hover,
+.sighting-item.active {
+  background: var(--mint-soft);
+  border-color: var(--green-bright);
+}
+
+.sighting-item img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.sighting-item span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sighting-item strong {
+  font-size: 0.9rem;
+}
+
+.sighting-item small {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: 0.78rem;
+  color: var(--text-soft);
+}
+
+.api-note {
+  margin: 26px 0 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+/* หน้า Statistics */
+
+.stat-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 20px 22px;
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.stat-card span {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-soft);
+}
+
+.stat-card strong {
+  font-size: 2rem;
+  line-height: 1.1;
+  color: var(--green-dark);
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.chart-card {
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 24px 26px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.chart-wide {
+  grid-column: 1 / -1;
+}
+
+.chart-card h2 {
+  margin: 0 0 18px;
+  font-size: 1.1rem;
+  color: var(--green-mid);
+}
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  padding-top: 8px;
+}
+
+.bar-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.bar-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  width: 100%;
+  height: 150px;
+}
+
+.bar-value {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--green-mid);
+}
+
+.bar-fill {
+  width: 70%;
+  max-width: 34px;
+  min-height: 4px;
+  border-radius: 8px 8px 4px 4px;
+  background: linear-gradient(180deg, var(--green-bright), var(--green-mid));
+}
+
+.bar-label {
+  font-size: 0.72rem;
+  color: var(--text-soft);
+  white-space: nowrap;
+}
+
+.donut-wrap {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 8px 0;
+}
+
+.donut {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.donut span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 50%;
+  background: var(--white);
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+.donut strong {
+  font-size: 1.5rem;
+  color: var(--green-dark);
+}
+
+.donut-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.donut-legend li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.92rem;
+  color: var(--text-soft);
+}
+
+.donut-legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 4px;
+}
+
+.donut-legend strong {
+  margin-left: auto;
+  color: var(--green-dark);
+}
+
+.hbar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.hbar-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--green-dark);
+}
+
+.hbar-label em {
+  font-style: normal;
+  font-weight: 500;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+}
+
+.hbar-track {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--mint-soft);
+  overflow: hidden;
+}
+
+.hbar-fill {
+  height: 100%;
+  min-width: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--green-bright), var(--green-mid));
+}
+
+.hbar-fill.alt {
+  background: linear-gradient(90deg, #95d5b2, var(--green-dark));
+}
+
+/* หน้า Nature Knowledge */
+
+.knowledge-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.knowledge-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--mint);
+  border-radius: 22px;
+  padding: 26px 28px;
+  box-shadow: 0 12px 30px rgba(27, 67, 50, 0.07);
+}
+
+.knowledge-tag {
+  align-self: flex-start;
+  margin-bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--mint-soft);
+  color: var(--green-mid);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.knowledge-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+.knowledge-card > p {
+  margin: 0 0 14px;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--text-soft);
+}
+
+.knowledge-card details {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px dashed var(--mint);
+}
+
+.knowledge-card summary {
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--green-mid);
+}
+
+.knowledge-card details p {
+  margin: 10px 0 0;
+  font-size: 0.93rem;
+  line-height: 1.8;
+  color: var(--text-soft);
+}
+
+/* ปรับเมนูและlayoutบนจอเล็ก */
+
+@media (max-width: 1024px) {
+  .navbar {
+    flex-wrap: wrap;
+  }
+
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .menu a {
+    font-size: 0.76rem;
+    letter-spacing: 0.08em;
+  }
+}
+
+@media (max-width: 900px) {
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .chart-grid,
+  .knowledge-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-wide {
+    grid-column: auto;
+  }
+
+  .donut-wrap {
+    justify-content: center;
+  }
+
+  .bar-chart {
+    overflow-x: auto;
+  }
+
+  .identify-card {
+    padding: 20px;
+  }
+
+  .identify-result-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }

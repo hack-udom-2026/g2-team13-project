@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="คาร์เนชัน">
+  <rect width="400" height="260" fill="#fdf2f4"/>
+  <ellipse cx="200" cy="238" rx="140" ry="16" fill="#d8f0e0"/>
+  <path d="M200 236 C196 184 202 142 200 112" fill="none" stroke="#40916c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M200 190 C170 184 150 166 144 142 C174 146 194 162 200 184Z" fill="#52b788"/>
+  <path d="M200 172 C228 166 246 148 252 126 C224 130 206 146 200 166Z" fill="#40916c"/>
+  <g transform="translate(200 92)">
+    <g fill="#f28aa4">
+      <path d="M0 0 L-42 -14 L-34 -46 L-10 -38 L0 -72 L10 -38 L34 -46 L42 -14 L28 12 L10 4 L0 28 L-10 4 L-28 12Z"/>
+      <path d="M0 0 L-30 -22 L-16 -52 L2 -40 L20 -54 L30 -24 L18 2 L32 22 L8 18 L0 40 L-12 18 L-36 22 L-24 0Z" fill="#f7b3c4"/>
+      <path d="M0 4 L-18 -14 L-8 -34 L8 -32 L20 -12 L14 10 L0 24 L-14 10Z" fill="#fde2e8"/>
+      <path d="M0 4 L-8 -12 L8 -16 L12 2Z" fill="#e76f51"/>
+    </g>
+  </g>
+  <g transform="translate(300 140) scale(0.62)">
+    <g fill="#e76f51">
+      <path d="M0 0 L-42 -14 L-34 -46 L-10 -38 L0 -72 L10 -38 L34 -46 L42 -14 L28 12 L10 4 L0 28 L-10 4 L-28 12Z"/>
+      <path d="M0 0 L-30 -22 L-16 -52 L2 -40 L20 -54 L30 -24 L18 2 L32 22 L8 18 L0 40 L-12 18 L-36 22 L-24 0Z" fill="#f4a261"/>
+    </g>
+  </g>
+  <path d="M300 156 C298 190 286 214 266 236" fill="none" stroke="#40916c" stroke-width="5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ต้นโกงกาง">
+  <rect width="400" height="260" fill="#d8f0e0"/>
+  <rect y="196" width="400" height="64" fill="#95d5b2"/>
+  <g fill="none" stroke="#8b5e34" stroke-width="9" stroke-linecap="round">
+    <path d="M200 196 L156 232 M200 196 L182 236 M200 196 L218 236 M200 196 L244 232"/>
+  </g>
+  <rect x="188" y="128" width="24" height="74" rx="6" fill="#8b5e34"/>
+  <circle cx="152" cy="102" r="48" fill="#2d6a4f"/>
+  <circle cx="248" cy="100" r="52" fill="#40916c"/>
+  <circle cx="200" cy="70" r="54" fill="#52b788"/>
+  <circle cx="178" cy="122" r="36" fill="#40916c"/>
+  <circle cx="230" cy="124" r="38" fill="#2d6a4f"/>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M60 220 q14 -8 28 0"/>
+    <path d="M292 230 q14 -8 28 0"/>
+    <path d="M120 244 q14 -8 28 0"/>
+  </g>
+  <g fill="#8b5e34">
+    <ellipse cx="196" cy="164" rx="5" ry="9" transform="rotate(20 196 164)"/>
+    <ellipse cx="212" cy="176" rx="5" ry="9" transform="rotate(-18 212 176)"/>
+  </g>
+</svg>

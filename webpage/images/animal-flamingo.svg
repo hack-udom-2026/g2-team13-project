@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="นกฟลามิงโก">
+  <rect width="400" height="260" fill="#d8f0e0"/>
+  <path d="M0 212 Q100 196 200 212 T400 206 V260 H0Z" fill="#95d5b2"/>
+  <g fill="none" stroke="#f4a6b8" stroke-width="8" stroke-linecap="round">
+    <path d="M196 214 L190 178"/>
+    <path d="M232 214 L228 178"/>
+  </g>
+  <g fill="none" stroke="#e76f51" stroke-width="6" stroke-linecap="round">
+    <path d="M190 214 l-16 12 M190 214 l14 12"/>
+    <path d="M228 214 l-14 12 M228 214 l16 12"/>
+  </g>
+  <ellipse cx="208" cy="152" rx="58" ry="42" fill="#f7a8c4" transform="rotate(-12 208 152)"/>
+  <ellipse cx="196" cy="158" rx="38" ry="28" fill="#ffc2d6" transform="rotate(-12 196 158)"/>
+  <path d="M240 136 C258 100 278 74 292 50" fill="none" stroke="#f7a8c4" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="294" cy="48" r="22" fill="#f7a8c4"/>
+  <circle cx="302" cy="42" r="5" fill="#1b2b1f"/>
+  <circle cx="303" cy="41" r="2" fill="#faf6ec"/>
+  <path d="M312 48 C328 46 340 52 346 62 C334 66 320 62 308 56Z" fill="#f4c430"/>
+  <path d="M308 56 C316 58 324 60 330 62 C322 68 312 68 304 62Z" fill="#2b2b2b"/>
+  <path d="M296 70 C290 84 280 94 268 100" fill="none" stroke="#f7a8c4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M254 128 C270 134 280 146 282 160 C266 154 254 142 246 132Z" fill="#e76f51" opacity="0.75"/>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.6">
+    <path d="M60 228 q14 -8 28 0"/>
+    <path d="M326 232 q14 -8 28 0"/>
+  </g>
+</svg>

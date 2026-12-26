@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="หญ้าแฝก">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="168" rx="170" ry="12" fill="#cde7d5"/>
+  <path d="M200 168 C188 204 168 226 138 238 C168 206 184 188 192 166Z" fill="#8b5e34"/>
+  <path d="M200 168 C208 208 232 232 268 240 C236 210 216 190 208 168Z" fill="#a47532"/>
+  <path d="M200 168 C196 200 186 224 168 236 C186 208 192 190 194 168Z" fill="#6f4a28"/>
+  <path d="M200 168 C214 198 240 216 274 220 C238 204 220 188 208 168Z" fill="#6f4a28"/>
+  <g fill="none" stroke="#40916c" stroke-width="8" stroke-linecap="round">
+    <path d="M200 166 C196 110 180 54 150 16"/>
+    <path d="M200 166 C202 106 200 54 200 8"/>
+    <path d="M200 166 C210 110 228 58 258 18"/>
+    <path d="M200 166 C180 120 148 86 108 64"/>
+    <path d="M200 166 C224 124 262 94 304 74"/>
+  </g>
+  <g fill="none" stroke="#52b788" stroke-width="7" stroke-linecap="round">
+    <path d="M200 166 C186 118 166 82 136 58"/>
+    <path d="M200 166 C216 118 238 84 268 60"/>
+    <path d="M200 166 C198 120 194 78 188 40"/>
+    <path d="M200 166 C206 120 212 78 220 42"/>
+  </g>
+  <g fill="none" stroke="#8b5e34" stroke-width="5" stroke-linecap="round">
+    <path d="M180 168 C168 206 142 230 108 242"/>
+    <path d="M168 168 C150 200 120 222 86 232"/>
+    <path d="M222 168 C240 204 264 224 298 236"/>
+    <path d="M236 168 C258 198 288 216 322 224"/>
+  </g>
+</svg>

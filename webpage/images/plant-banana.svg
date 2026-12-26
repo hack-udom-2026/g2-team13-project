@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="กล้วย">
+  <rect width="400" height="260" fill="#e8f4ec"/>
+  <ellipse cx="200" cy="240" rx="150" ry="16" fill="#cde7d5"/>
+  <path d="M168 240 C166 180 178 120 198 76" fill="none" stroke="#8b5e34" stroke-width="14" stroke-linecap="round"/>
+  <g fill="#52b788">
+    <path d="M196 86 C146 90 102 118 88 160 C136 158 178 132 200 100Z"/>
+    <path d="M200 92 C250 88 294 114 310 154 C262 154 222 130 200 106Z"/>
+    <path d="M196 80 C186 42 156 18 118 16 C132 52 158 78 194 92Z"/>
+    <path d="M202 82 C224 48 258 32 296 38 C278 70 242 90 206 96Z"/>
+  </g>
+  <g fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round">
+    <path d="M196 96 C152 116 122 136 100 152"/>
+    <path d="M202 100 C244 118 276 136 298 150"/>
+    <path d="M194 84 C170 62 148 44 128 30"/>
+    <path d="M206 84 C234 66 260 54 286 46"/>
+  </g>
+  <path d="M200 96 C184 116 178 140 180 162" fill="none" stroke="#2d6a4f" stroke-width="6" stroke-linecap="round"/>
+  <g fill="#f4c430" stroke="#d9a020" stroke-width="2">
+    <path d="M168 150 C150 168 148 190 162 198 C176 190 182 170 180 152Z"/>
+    <path d="M182 152 C166 172 166 194 180 202 C194 192 198 170 194 154Z"/>
+    <path d="M196 154 C182 174 184 196 198 204 C212 192 214 170 208 156Z"/>
+  </g>
+</svg>

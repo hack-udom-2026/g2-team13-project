@@ -1,0 +1,31 @@
+CREATE TABLE IF NOT EXISTS users (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  username TEXT NOT NULL,
+  email TEXT NOT NULL UNIQUE,
+  password TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS sessions (
+  id TEXT PRIMARY KEY,
+  user_id INTEGER NOT NULL,
+  expires_at INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS species (
+  id INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  sci TEXT NOT NULL,
+  category TEXT NOT NULL,
+  habitat TEXT NOT NULL,
+  description TEXT NOT NULL,
+  image_url TEXT NOT NULL DEFAULT ''
+);
+
+CREATE TABLE IF NOT EXISTS occurrences (
+  id INTEGER PRIMARY KEY,
+  species_id INTEGER NOT NULL,
+  place TEXT NOT NULL,
+  lat REAL NOT NULL,
+  lng REAL NOT NULL,
+  found_on TEXT NOT NULL
+);

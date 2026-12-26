@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="หมีขั้วโลก">
+  <rect width="400" height="260" fill="#d8ecf0"/>
+  <ellipse cx="200" cy="232" rx="180" ry="26" fill="#f4fafb"/>
+  <g fill="#fafefe" stroke="#b9d4da" stroke-width="3">
+    <rect x="132" y="188" width="36" height="50" rx="16"/>
+    <rect x="220" y="188" width="36" height="50" rx="16"/>
+    <ellipse cx="190" cy="164" rx="92" ry="56"/>
+    <circle cx="292" cy="140" r="46"/>
+    <circle cx="262" cy="100" r="17"/>
+    <circle cx="322" cy="100" r="17"/>
+  </g>
+  <ellipse cx="292" cy="154" rx="26" ry="20" fill="#f4fafb" stroke="#b9d4da" stroke-width="3"/>
+  <circle cx="278" cy="134" r="5" fill="#1b2b1f"/>
+  <circle cx="306" cy="134" r="5" fill="#1b2b1f"/>
+  <ellipse cx="292" cy="148" rx="8" ry="6" fill="#1b2b1f"/>
+  <path d="M284 158 C288 164 296 164 300 158" fill="none" stroke="#1b2b1f" stroke-width="3" stroke-linecap="round"/>
+  <path d="M112 152 C86 140 70 120 64 98 C84 104 102 120 114 140Z" fill="#fafefe" stroke="#b9d4da" stroke-width="3"/>
+  <g fill="none" stroke="#a8cfe0" stroke-width="3" stroke-linecap="round" opacity="0.7">
+    <path d="M34 226 q14 -8 28 0"/>
+    <path d="M320 228 q14 -8 28 0"/>
+  </g>
+</svg>

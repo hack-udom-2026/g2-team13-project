@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="มะม่วง">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="240" rx="160" ry="18" fill="#cde7d5"/>
+  <rect x="188" y="132" width="24" height="106" rx="7" fill="#8b5e34"/>
+  <path d="M200 168 L164 142 M200 156 L236 134" stroke="#8b5e34" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="154" cy="104" r="52" fill="#2d6a4f"/>
+  <circle cx="246" cy="100" r="54" fill="#40916c"/>
+  <circle cx="200" cy="68" r="58" fill="#52b788"/>
+  <circle cx="176" cy="126" r="40" fill="#40916c"/>
+  <circle cx="228" cy="128" r="42" fill="#2d6a4f"/>
+  <g fill="#f4c430" stroke="#e09f3e" stroke-width="2">
+    <ellipse cx="160" cy="140" rx="13" ry="17"/>
+    <ellipse cx="244" cy="138" rx="13" ry="17"/>
+    <ellipse cx="204" cy="156" rx="14" ry="18"/>
+  </g>
+  <ellipse cx="140" cy="72" rx="16" ry="8" fill="#95d5b2" transform="rotate(-28 140 72)"/>
+  <ellipse cx="264" cy="76" rx="16" ry="8" fill="#95d5b2" transform="rotate(24 264 76)"/>
+  <path d="M202 88 C208 78 220 72 230 72 C226 84 216 92 204 94Z" fill="#95d5b2"/>
+</svg>

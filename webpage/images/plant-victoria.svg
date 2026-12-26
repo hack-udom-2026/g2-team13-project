@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="บัวกระด้ง">
+  <rect width="400" height="260" fill="#d8f0e0"/>
+  <rect y="190" width="400" height="70" fill="#95d5b2"/>
+  <ellipse cx="196" cy="168" rx="152" ry="52" fill="#40916c"/>
+  <ellipse cx="196" cy="160" rx="152" ry="50" fill="#52b788"/>
+  <ellipse cx="196" cy="160" rx="120" ry="38" fill="#74c69d"/>
+  <g stroke="#2d6a4f" stroke-width="3" fill="none" opacity="0.6">
+    <path d="M196 160 L80 132 M196 160 L110 194 M196 160 L200 112 M196 160 L286 120 M196 160 L312 172 M196 160 L270 198"/>
+  </g>
+  <path d="M76 158 C40 140 36 108 60 84 C92 108 104 138 104 160Z" fill="#2d6a4f"/>
+  <g transform="translate(300 100)">
+    <g fill="#f7a8c4">
+      <ellipse cx="0" cy="-30" rx="14" ry="26"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-30" rx="14" ry="26" transform="rotate(315)"/>
+    </g>
+    <circle cx="0" cy="0" r="13" fill="#f4c430"/>
+  </g>
+  <g fill="none" stroke="#faf6ec" stroke-width="3" opacity="0.6">
+    <path d="M48 226 q14 -8 28 0"/>
+    <path d="M310 232 q14 -8 28 0"/>
+  </g>
+</svg>

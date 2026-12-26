@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="หมีแพนด้า">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="236" rx="160" ry="18" fill="#cde7d5"/>
+  <g stroke="#40916c" stroke-width="9" stroke-linecap="round">
+    <path d="M320 236 V64"/>
+    <path d="M320 120 L288 96"/>
+    <path d="M320 164 L350 140"/>
+  </g>
+  <g fill="#52b788">
+    <ellipse cx="278" cy="86" rx="26" ry="8" transform="rotate(-24 278 86)"/>
+    <ellipse cx="360" cy="130" rx="26" ry="8" transform="rotate(24 360 130)"/>
+    <ellipse cx="286" cy="150" rx="24" ry="7" transform="rotate(-18 286 150)"/>
+  </g>
+  <ellipse cx="180" cy="180" rx="82" ry="62" fill="#faf6ec"/>
+  <ellipse cx="120" cy="200" rx="34" ry="26" fill="#2b2b2b"/>
+  <ellipse cx="232" cy="200" rx="34" ry="26" fill="#2b2b2b"/>
+  <ellipse cx="130" cy="238" rx="34" ry="16" fill="#2b2b2b"/>
+  <ellipse cx="230" cy="238" rx="34" ry="16" fill="#2b2b2b"/>
+  <path d="M92 156 C96 124 132 116 160 138 L146 166 C126 152 106 154 92 156Z" fill="#2b2b2b"/>
+  <path d="M266 156 C262 124 226 116 198 138 L212 166 C232 152 252 154 266 156Z" fill="#2b2b2b"/>
+  <circle cx="176" cy="106" r="56" fill="#faf6ec"/>
+  <circle cx="132" cy="62" r="20" fill="#2b2b2b"/>
+  <circle cx="220" cy="62" r="20" fill="#2b2b2b"/>
+  <ellipse cx="154" cy="106" rx="16" ry="20" fill="#2b2b2b" transform="rotate(-12 154 106)"/>
+  <ellipse cx="198" cy="106" rx="16" ry="20" fill="#2b2b2b" transform="rotate(12 198 106)"/>
+  <circle cx="158" cy="106" r="5" fill="#faf6ec"/>
+  <circle cx="194" cy="106" r="5" fill="#faf6ec"/>
+  <ellipse cx="176" cy="132" rx="9" ry="6" fill="#2b2b2b"/>
+  <path d="M168 142 C174 148 180 148 186 142" fill="none" stroke="#2b2b2b" stroke-width="3" stroke-linecap="round"/>
+</svg>

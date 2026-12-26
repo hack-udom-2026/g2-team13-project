@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="สิงโต">
+  <rect width="400" height="260" fill="#fdf4dc"/>
+  <ellipse cx="200" cy="234" rx="160" ry="18" fill="#cde7d5"/>
+  <path d="M108 158 C72 164 58 190 52 218 C72 212 92 196 104 174Z" fill="#e9b872"/>
+  <path d="M58 200 C44 198 34 204 26 214 C42 220 58 216 68 208Z" fill="#8b5e34"/>
+  <rect x="132" y="192" width="28" height="46" rx="12" fill="#e9b872"/>
+  <rect x="228" y="192" width="28" height="46" rx="12" fill="#e9b872"/>
+  <ellipse cx="192" cy="172" rx="88" ry="50" fill="#e9b872"/>
+  <ellipse cx="192" cy="180" rx="60" ry="28" fill="#f4d8a8"/>
+  <circle cx="296" cy="136" r="62" fill="#8b5e34"/>
+  <circle cx="296" cy="136" r="50" fill="#b07d4e"/>
+  <circle cx="296" cy="136" r="40" fill="#f4d8a8"/>
+  <circle cx="270" cy="96" r="14" fill="#8b5e34"/>
+  <circle cx="322" cy="96" r="14" fill="#8b5e34"/>
+  <circle cx="270" cy="96" r="8" fill="#e9b872"/>
+  <circle cx="322" cy="96" r="8" fill="#e9b872"/>
+  <circle cx="280" cy="130" r="6" fill="#1b2b1f"/>
+  <circle cx="312" cy="130" r="6" fill="#1b2b1f"/>
+  <circle cx="281" cy="129" r="2" fill="#faf6ec"/>
+  <circle cx="311" cy="129" r="2" fill="#faf6ec"/>
+  <path d="M286 148 L296 156 L306 148Z" fill="#6f4a28"/>
+  <path d="M296 156 C292 168 286 172 280 170 M296 156 C300 168 306 172 312 170" fill="none" stroke="#6f4a28" stroke-width="4" stroke-linecap="round"/>
+  <path d="M150 150 L162 176 L138 172Z" fill="#c99a5b"/>
+</svg>

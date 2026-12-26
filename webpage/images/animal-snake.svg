@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="งู">
+  <rect width="400" height="260" fill="#e3f2e8"/>
+  <ellipse cx="200" cy="238" rx="160" ry="18" fill="#b7e4c7"/>
+  <path d="M70 208 C70 164 112 148 160 166 C196 180 214 208 256 208 C290 208 314 188 318 158" fill="none" stroke="#40916c" stroke-width="34" stroke-linecap="round"/>
+  <path d="M70 208 C70 164 112 148 160 166 C196 180 214 208 256 208 C290 208 314 188 318 158" fill="none" stroke="#74c69d" stroke-width="14" stroke-linecap="round" stroke-dasharray="18 16"/>
+  <path d="M310 138 C306 104 318 76 346 64 C356 86 354 112 336 132Z" fill="#40916c"/>
+  <ellipse cx="344" cy="70" rx="30" ry="22" fill="#52b788" transform="rotate(-24 344 70)"/>
+  <circle cx="352" cy="62" r="5" fill="#f4c430"/>
+  <circle cx="353" cy="62" r="2.5" fill="#1b2b1f"/>
+  <path d="M368 76 C378 80 386 86 388 96 C380 94 372 92 364 88Z" fill="#e76f51"/>
+  <path d="M388 96 L396 108 M388 96 L380 108" stroke="#e76f51" stroke-width="3" stroke-linecap="round"/>
+  <path d="M322 150 C306 138 300 120 302 100" fill="none" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#b7e4c7">
+    <circle cx="152" cy="160" r="5"/>
+    <circle cx="200" cy="186" r="5"/>
+    <circle cx="256" cy="206" r="5"/>
+  </g>
+</svg>

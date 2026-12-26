@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ช้างแอฟริกา">
+  <rect width="400" height="260" fill="#fdf4dc"/>
+  <ellipse cx="200" cy="238" rx="170" ry="18" fill="#d8e8c8"/>
+  <rect x="136" y="186" width="42" height="54" rx="14" fill="#7c8794"/>
+  <rect x="214" y="186" width="42" height="54" rx="14" fill="#7c8794"/>
+  <ellipse cx="194" cy="158" rx="94" ry="62" fill="#8d99ae"/>
+  <circle cx="286" cy="136" r="50" fill="#8d99ae"/>
+  <ellipse cx="238" cy="126" rx="38" ry="48" fill="#9aa5b5"/>
+  <path d="M240 112 C270 138 302 144 322 132 C316 162 292 178 266 176 C248 166 238 142 240 112Z" fill="#9aa5b5"/>
+  <ellipse cx="262" cy="118" rx="20" ry="28" fill="#8d99ae"/>
+  <path d="M316 138 C336 172 322 206 306 226 C298 236 282 228 290 212 C306 186 304 158 296 142Z" fill="#8d99ae"/>
+  <path d="M300 168 C314 180 312 198 302 204 C294 192 292 178 296 168Z" fill="#faf6ec"/>
+  <path d="M290 178 C302 188 302 202 294 208 C286 196 284 186 290 178Z" fill="#faf6ec"/>
+  <circle cx="296" cy="122" r="6" fill="#1b2b1f"/>
+  <path d="M94 148 C86 164 88 186 100 198 C108 180 106 160 100 146Z" fill="#8d99ae"/>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="ลิ้นมังกร">
+  <rect width="400" height="260" fill="#fdf9ee"/>
+  <ellipse cx="200" cy="238" rx="130" ry="16" fill="#cde7d5"/>
+  <path d="M130 232 L144 190 H256 L270 232Z" fill="#d9a04b"/>
+  <path d="M138 200 H262 L256 190 H144Z" fill="#c98b3a"/>
+  <g stroke-linejoin="round" stroke-width="4">
+    <path d="M186 236 C160 190 132 120 120 48 C160 96 184 162 200 236Z" fill="#2d6a4f" stroke="#1b4332"/>
+    <path d="M210 236 C230 186 254 118 266 44 C286 104 268 180 232 236Z" fill="#40916c" stroke="#1b4332"/>
+    <path d="M198 236 C196 182 200 118 204 54 C218 116 218 182 212 236Z" fill="#52b788" stroke="#1b4332"/>
+    <path d="M168 236 C148 202 132 168 122 128 C146 158 168 192 184 236Z" fill="#40916c" stroke="#1b4332"/>
+    <path d="M234 236 C254 198 272 164 282 122 C292 168 272 212 248 236Z" fill="#2d6a4f" stroke="#1b4332"/>
+  </g>
+  <g fill="none" stroke="#b7e4c7" stroke-width="3">
+    <path d="M128 74 C150 126 172 182 190 230"/>
+    <path d="M258 70 C246 130 230 184 212 230"/>
+    <path d="M204 76 C204 128 204 180 204 230"/>
+    <path d="M136 148 C150 176 166 206 180 230"/>
+    <path d="M272 148 C258 180 244 208 232 230"/>
+  </g>
+</svg>
